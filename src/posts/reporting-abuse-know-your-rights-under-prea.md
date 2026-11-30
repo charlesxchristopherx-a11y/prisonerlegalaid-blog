@@ -24,4 +24,6 @@ It's worth saying clearly that using these reporting channels is your right, not
 ---
 
 
-If you or someone you know needs to talk through reporting options, understand what a facility is supposed to provide, or just needs a confidential way to reach out for help, <a href="/#contact">Prisoner Legal Aid's intake page</a> offers a confidential intake — reach out whenever you're ready, at your own pace.
+If you or someone you know needs to talk through reporting options, understand what a facility is supposed to provide, or just needs a confidential way to reach out for help, <a href="/#contact">Prisoner Legal Aid's intake page</a> offers a confidential intake. Reach out whenever you're ready, at your own pace.
+
+If a staff member sexually assaulted someone you love in a jail or prison, that can also be a civil rights case, and families have won them. See [jail and prison abuse lawsuits families have won](https://prisonerlegalaid.com/state-cases-won/#assault), or [start a free case review](https://prisonerlegalaid.com/attorney-referral/#submit) and we will connect you with independent civil rights attorneys who take these cases.

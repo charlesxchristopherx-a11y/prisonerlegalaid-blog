@@ -27,3 +27,5 @@ None of this means every long segregation stay is unconstitutional, and it's imp
 
 
 If you're trying to put together a record of a segregation placement — classification reviews, grievance copies, a timeline that actually holds together — our <a href="/#services">Pro Se Services</a> can help you organize it into something a court can use. And if the pattern looks like it's crossed into genuinely indefinite, poorly reviewed isolation, our <a href="/litigation/">Full Lawsuit Support</a> program can connect you with an attorney who handles these cases and can evaluate whether it's worth pursuing.
+
+If he was beaten by staff or denied medical care while in segregation, that is a separate claim with its own clocks. See [how families start a case after a guard assault](https://prisonerlegalaid.com/excessive-force/) and [start a free case review](https://prisonerlegalaid.com/attorney-referral/#submit).
