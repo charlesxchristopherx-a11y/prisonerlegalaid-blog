@@ -72,6 +72,10 @@ Notice the last one says "could have been discovered," not "were discovered." Fo
 
 He also generally gets one § 2255 motion. A second one needs permission from the court of appeals, and that is hard to get. Read [why the first motion is usually the only one](/blog/second-or-successive-motions-one-shot/) before anything is filed. Every claim belongs in the first motion.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
+If he pleaded guilty because of what his lawyer told him, read [he pleaded guilty because his lawyer misled him](/blog/pleaded-guilty-lawyer-misled-him/).
+
 ## What you can gather this week
 
 - Write down what he tells you the lawyer did and did not do, with dates. Visits, calls, what was said about a plea.

@@ -56,6 +56,10 @@ Like AEDPA's habeas limitations period, § 2255 motions must generally be filed 
 
 Miss the window, and the court may never reach the substance of your claim — regardless of how strong it is.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
+Two situations families ask about most: [he pleaded guilty because his lawyer misled him](/blog/pleaded-guilty-lawyer-misled-him/) and [he lost his appeal. Is it over?](/blog/husband-lost-his-appeal-is-it-over/)
+
 ## One motion, generally
 
 Federal prisoners generally get one § 2255 motion. A "[second or successive](/blog/second-or-successive-motions-one-shot/)" motion requires prior authorization from the court of appeals, and is limited to newly discovered evidence establishing innocence by clear and convincing evidence, or a new, retroactive rule of constitutional law. This makes getting the first motion right — complete, properly supported, and timely — critical.

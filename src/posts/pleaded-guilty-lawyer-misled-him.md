@@ -88,6 +88,8 @@ In practice he gets one attempt at this, so the first filing has to carry everyt
 - A copy of every letter and every plea offer in the file.
 - A note of what he says he would have done if he had been told the truth.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## What to do next
 
 Pick one item off that list and do it this afternoon. The letter to the trial lawyer is the slowest piece, so send that one first. When you have the file and his signed statement, call the Prisoner Legal Aid Family Help Line at [786-408-5073](tel:+17864085073). We prepare the paperwork and connect families with independent civil rights attorneys.

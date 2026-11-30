@@ -94,6 +94,8 @@ This changes everything, so check it before you spend another dollar. Under 28 U
 
 The practical lesson runs backwards from there: if he has not filed yet, every claim he has belongs in that one motion. Read [why the first motion is usually the only one](/blog/second-or-successive-motions-one-shot/) before anything goes in the mail.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## A short checklist
 
 - Write down who was sentenced where, and the date the conviction became final. Everything turns on that date.

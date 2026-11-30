@@ -50,6 +50,8 @@ None of the exceptions above are things to count on. Equitable tolling is descri
 
 Once the dates are worked out, [what the filing requires](/checklists/2254-filing/) is laid out in one checklist.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## Primary authorities
 
 - [28 U.S.C. § 2244(d)](https://uscode.house.gov/us/usc/119-124/t28/s2244/) — the one-year limitations period and statutory tolling

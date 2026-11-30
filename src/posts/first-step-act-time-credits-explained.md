@@ -75,6 +75,8 @@ If the prison process is finished and the answer is still wrong, the court route
 
 One piece of good news. Finishing the prison process first is not an absolute rule. As the court said in Villegas-Escobar v. Derr: "Exhaustion may be excused if the administrative remedy is inadequate, ineffective, or if attempting to exhaust would be futile or would cause irreparable injury." That is a narrow door, and it is not a reason to skip the filings. It is a reason to document every delay and every bounced form, because that record is the argument.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## Your checklist
 
 - Get the sentence computation sheet and the FSA Time Credit Assessment, in writing, this week.

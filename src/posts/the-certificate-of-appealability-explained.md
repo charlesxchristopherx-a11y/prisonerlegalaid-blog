@@ -46,6 +46,8 @@ Seeking a COA does not eliminate the need to file a timely notice of appeal; the
 
 The practical stakes of understanding this system are significant, and they compound with everything else in post-conviction practice: a COA application isn't a formality to rush through, and it isn't the place to throw every conceivable argument at the wall hoping something sticks — courts have specifically criticized "scattershot" COA applications that undermine the statute's screening purpose. The strongest COA request identifies the one or two issues where reasonable jurists genuinely could disagree with the district court, and explains concretely why, rather than restating the entire case.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## Primary authorities
 
 - [28 U.S.C. § 2253(c)](https://uscode.house.gov/us/usc/119-124/t28/s2253/) — the certificate-of-appealability requirement

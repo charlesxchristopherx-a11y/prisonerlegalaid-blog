@@ -84,6 +84,8 @@ He cannot simply appeal. Under 28 U.S.C. § 2253(c)(2), "A certificate of appeal
 
 And he usually gets one motion. A [second or successive](/blog/second-or-successive-motions-one-shot/) motion has to be certified by a panel of the court of appeals under 28 U.S.C. § 2255(h), and only for newly discovered evidence of the strength the statute describes or a new rule of constitutional law made retroactive by the Supreme Court. So the first motion needs to carry everything. Filing a thin one quickly is worse than filing a complete one on time.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## Checklist
 
 - Write down the date the judgment of conviction became final, and the deadline one year later.

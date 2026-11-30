@@ -46,6 +46,8 @@ The single biggest practical lesson here is that timing and sequence are not tec
 
 That's cold comfort to someone whose case actually was defaulted, but it points to the practical lesson: every claim, at every stage — trial objection, direct appeal, state collateral petition — needs to be raised the way the state's own rules require, the first time, because the default that happens at any one of those stages can end up controlling everything that comes after it in federal court, no matter how strong the claim turns out to be on the merits nobody ever reaches.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## Primary authorities
 
 - *Murray v. Carrier*, 477 U.S. 478 (1986)

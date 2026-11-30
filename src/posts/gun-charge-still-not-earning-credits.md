@@ -76,6 +76,8 @@ Every prisoner in the reported cases went through that chain first and only then
 
 ---
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## The First 72 Hours
 
 We put the whole checklist in one place — the records and computations to ask for, the written

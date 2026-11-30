@@ -60,6 +60,8 @@ That's the pattern worth sitting with: the law here isn't complicated because th
 
 Before anything is filed, [what a § 2241 petition needs](/checklists/2241-filing/) — exhaustion, the right court, and the fee — is set out step by step.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## Primary authorities
 
 - [28 U.S.C. § 2241](https://uscode.house.gov/us/usc/119-124/t28/s2241/) — the general habeas corpus statute

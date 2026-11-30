@@ -95,6 +95,10 @@ Neither is easy. Both are real.
 - Relying on a new Supreme Court decision without checking whether it was made retroactively applicable on collateral review.
 - Letting the record of what he asked for and never got go cold. That record is the start date argument and the diligence argument, and it fades fast.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
+If his direct appeal already failed, read [my husband lost his appeal. Is it over?](/blog/husband-lost-his-appeal-is-it-over/)
+
 ## Your checklist
 
 1. Order the docket sheet from the sentencing court this week.

@@ -79,6 +79,8 @@ One issue per form. Keep it to the date and nothing else.
 - Have him mail you a copy of every form the day he files it.
 - Calendar the response dates: 20 days, then 30, then 40. Treat silence as a denial and appeal.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## Where to start
 
 Start with the computation sheet and the last two assessments. They tell you which of the three problems you actually have, and that changes what he files and when.

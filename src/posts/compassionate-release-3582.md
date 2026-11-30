@@ -93,6 +93,8 @@ Neither decision touched the thing you actually have. His health.
 - If the warden denies it, get the written reasons and start the appeal.
 - Keep the conviction arguments out of this motion.
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## The next thing to do
 
 Write the request this week and start the release plan tonight. Nobody in there can build that for him. If you want a second set of eyes before it goes to the warden, [send us a message](/#contact) or call Charles Christopher at 786-408-5073.

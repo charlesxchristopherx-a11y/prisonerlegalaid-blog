@@ -107,6 +107,8 @@ Nobody can tell you how this ends. What you can do is get those four facts off h
 
 ---
 
+**What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
+
 ## The First 72 Hours
 
 We put the whole checklist in one place: the written requests you can copy, the paperwork to ask
