@@ -90,6 +90,13 @@ layout: base.njk
   <p class="byline" style="font-size:15px;color:#5b6470;margin:-6px 0 22px">
     {% if author_name %}Written by <strong style="color:#14181f">{{ author_name }}{% if author_role %}, {{ author_role }}{% endif %}</strong>{% else %}Written by <a href="/editorial-standards/" style="color:#14181f;font-weight:600">Prisoner Legal Aid</a>{% endif %}
   </p>
+  {#- Verdict / outcome banner for case write-ups (added 2026-11-30; same fields as .com). -#}
+  {% if stat %}
+  <div class="stat-block" style="background:#14181f;color:#fff;padding:22px 26px;margin:0 0 24px;display:flex;flex-direction:column;gap:4px">
+    <span style="font-size:34px;line-height:1.1;font-weight:700">{{ stat }}</span>
+    <span style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85">{{ statLabel }}</span>
+  </div>
+  {% endif %}
   {% if answer %}
   {# Answer-first block. AI retrieval chunks pages and strongly favors a
      direct, self-contained answer near the top over a narrative that builds
