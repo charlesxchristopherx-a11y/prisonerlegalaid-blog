@@ -1,11 +1,12 @@
 ---
-title: "How Long Do You Have to File a Federal Habeas Petition?"
+title: "How Long Does He Have to Take His State Case to Federal Court?"
+seoTitle: "Federal Habeas Deadline: How Long Does He Have to File?"
 description: "State prisoners usually get one year to file federal habeas under § 2254, but the clock may start later than you think and can pause. How it works."
 date: 2026-08-15
 category: "Post-Conviction · § 2254"
 track: "post-conviction"
 hub: "2254"
-answer: "State prisoners generally have one year to file a federal habeas petition under § 2254. The clock runs from the latest of four trigger dates under § 2244(d)(1) — usually when direct review concluded. Time during which a properly filed state post-conviction application is pending does not count against the year."
+answer: "People in state prison generally have one year to file a federal habeas petition under § 2254. The clock runs from the latest of four trigger dates under § 2244(d)(1), usually when direct review concluded. Time during which a properly filed state post-conviction application is pending does not count against the year."
 faq:
   - q: "Does filing something in state court pause the clock?"
     a: "A properly filed application for state post-conviction or other collateral review tolls the period while it is pending. Whether a filing was 'properly filed' is itself litigated, so the safe assumption is that the clock is running."
@@ -21,7 +22,9 @@ authorities:
   - cite: "Lawrence v. Florida, 549 U.S. 327 (2007)"
     url: "https://www.courtlistener.com/opinion/145759/lawrence-v-florida/"
 ---
-Of all the deadlines in post-conviction practice, none gets more people in trouble than AEDPA's one-year statute of limitations for state habeas petitions. It sounds simple — one year — and that simplicity is exactly what makes it dangerous. The clock doesn't always start when people assume it does, and it can be paused by the right kind of state filing. Once the limitations period expires, the petition will ordinarily be dismissed as untimely unless statutory tolling, [equitable tolling](/blog/equitable-tolling-prison-mail-delays-2255-deadline/), the actual-innocence gateway, waiver, or another recognized doctrine applies. The deadline is not jurisdictional, but it is strictly enforced and should never be treated as optional.
+If your son or husband was convicted in state court and wants a federal court to look at his case, there is a one year deadline, and it may already be running. Write down the date his direct appeal ended this week.
+
+Of all the deadlines in post-conviction practice, none gets more people in trouble than AEDPA's one-year statute of limitations for state habeas petitions. It sounds simple, one year, and that simplicity is exactly what makes it dangerous. The clock doesn't always start when people assume it does, and it can be paused by the right kind of state filing. Once the limitations period expires, the petition will ordinarily be dismissed as untimely unless statutory tolling, [equitable tolling](/blog/equitable-tolling-prison-mail-delays-2255-deadline/), the actual-innocence gateway, waiver, or another recognized doctrine applies. The deadline is not jurisdictional, but it is strictly enforced and should never be treated as optional.
 
 ## Four possible start dates, not one
 

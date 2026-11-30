@@ -1,11 +1,12 @@
 ---
-title: "How to File a § 2255 Motion to Vacate a Federal Sentence"
+title: "Can He Get His Federal Sentence Undone?"
+seoTitle: "§ 2255 Motion: Can He Get His Federal Sentence Undone?"
 description: "A § 2255 motion challenges a federal conviction or sentence in the court that imposed it. What it covers, what it doesn't, and the one-year deadline."
 date: 2026-07-22
 category: "Post-Conviction · § 2255"
 track: "post-conviction"
 hub: "2255"
-answer: "A § 2255 motion asks the federal court that sentenced you to vacate, set aside, or correct that sentence. It is filed in your original criminal case, not as a new lawsuit, and generally must be filed within one year of the conviction becoming final. It is the primary post-conviction remedy for federal prisoners."
+answer: "Sometimes, and a one year clock usually governs it. A § 2255 motion asks the federal court that sentenced him to vacate, set aside, or correct that sentence. It is filed in his original criminal case, not as a new lawsuit, and generally must be filed within one year of the conviction becoming final. It is the primary post-conviction remedy for people in federal prison."
 faq:
   - q: "How long do I have to file a § 2255 motion?"
     a: "Generally one year, running from the latest of four trigger dates under § 2255(f) — most commonly the date the judgment of conviction became final. Missing it usually ends the case before a judge reaches the merits."
@@ -17,7 +18,7 @@ authorities:
   - cite: "28 U.S.C. § 2255"
     url: "https://uscode.house.gov/us/usc/119-124/t28/s2255/"
 ---
-If you're serving a federal sentence and believe your conviction or sentence was unconstitutional, unauthorized by law, or otherwise fundamentally flawed, 28 U.S.C. § 2255 is usually the vehicle for raising that challenge — not a new appeal, and not a state habeas petition. It's the federal post-conviction remedy built specifically for people convicted in federal court.
+If your son or husband is serving a federal sentence and believes his conviction or sentence was unconstitutional, unauthorized by law, or otherwise fundamentally flawed, 28 U.S.C. § 2255 is usually the way to raise that challenge. It is not a new appeal, and it is not a state habeas petition. It is the federal post-conviction remedy built for people convicted in federal court. Because the deadline is generally one year from the date his conviction became final, find out that date this week.
 
 ## What § 2255 actually is
 

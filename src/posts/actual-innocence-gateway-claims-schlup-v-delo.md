@@ -1,11 +1,12 @@
 ---
-title: "Can New Evidence of Innocence Reopen a Barred Habeas Claim?"
+title: "He Has New Evidence He Is Innocent. Can It Reopen His Case?"
+seoTitle: "Can New Evidence of Innocence Reopen a Barred Habeas Claim?"
 description: "New evidence of innocence can sometimes reopen claims barred by default or the deadline. The standard is hard, and it works differently than people think."
 date: 2026-08-13
 category: "Post-Conviction · § 2254"
 track: "post-conviction"
 hub: "2254"
-answer: "Actual innocence under Schlup v. Delo is a gateway, not a standalone claim. It does not decide the case by itself — it lets a federal court hear an otherwise barred constitutional claim. You must present new, reliable evidence making it more likely than not that no reasonable juror would have convicted you."
+answer: "Actual innocence under Schlup v. Delo is a gateway, not a standalone claim. It does not decide the case by itself; it lets a federal court hear an otherwise barred constitutional claim. He must present new, reliable evidence making it more likely than not that no reasonable juror would have convicted him."
 faq:
   - q: "Does proving actual innocence get me released?"
     a: "Not by itself. Schlup innocence is a procedural gateway that unlocks review of an underlying constitutional claim. You still have to win that underlying claim on its merits."
@@ -21,7 +22,9 @@ authorities:
   - cite: "Herrera v. Collins, 506 U.S. 390 (1993)"
     url: "https://www.courtlistener.com/opinion/112808/herrera-v-collins/"
 ---
-There's a phrase that gets thrown around loosely in post-conviction cases: "actual innocence." People use it to mean anything from genuine, provable factual innocence to a general sense that the case against them was weak or unfair. In federal habeas law, "actual innocence" as a legal doctrine is much narrower and much more specific than that everyday usage — and understanding exactly what it does, and doesn't, unlock is essential before relying on it.
+New evidence of innocence does not win the case by itself. What it can do is get a federal judge to hear a claim that was otherwise shut out. Here is what that takes.
+
+There's a phrase that gets thrown around loosely in post-conviction cases: "actual innocence." People use it to mean anything from genuine, provable factual innocence to a general sense that the case against them was weak or unfair. In federal habeas law, "actual innocence" as a legal doctrine is much narrower and much more specific than that everyday usage, and understanding exactly what it does, and doesn't, unlock is essential before relying on it.
 
 ## A gateway, not a standalone claim
 

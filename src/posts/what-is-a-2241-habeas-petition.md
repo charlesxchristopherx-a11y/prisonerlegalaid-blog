@@ -1,11 +1,12 @@
 ---
-title: "§ 2241 or § 2255: Which Petition Do You Actually File?"
+title: "Two Different Forms. Which One Does He Need?"
+seoTitle: "§ 2241 or § 2255: Which Petition Does He Need?"
 description: "§ 2241 challenges how a federal sentence is carried out, not the sentence. When it applies, where to file, and how it differs from § 2255."
 date: 2026-08-09
 category: "Post-Conviction · § 2241"
 track: "post-conviction"
 hub: "2241"
-answer: "A § 2241 habeas petition challenges how a federal sentence is being carried out — sentence computation, good-time or First Step Act credits, disciplinary sanctions affecting release date — rather than whether the conviction itself was valid. It is filed in the district where you are confined, not where you were sentenced."
+answer: "A § 2241 habeas petition challenges how a federal sentence is being carried out, such as sentence computation, good time or First Step Act credits, and disciplinary sanctions affecting his release date, rather than whether the conviction itself was valid. It is filed in the district where he is confined, not where he was sentenced."
 faq:
   - q: "What is the difference between § 2241 and § 2255?"
     a: "§ 2255 attacks the validity of the conviction or sentence and is filed in the sentencing court. § 2241 attacks the execution of the sentence — how the BOP is carrying it out — and is filed where you are confined."
@@ -21,7 +22,9 @@ authorities:
   - cite: "Preiser v. Rodriguez, 411 U.S. 475 (1973)"
     url: "https://www.courtlistener.com/opinion/108772/preiser-v-rodriguez/"
 ---
-Ask ten federal prisoners what a "habeas petition" gets you, and you'll probably get ten different answers — and at least half of them will be wrong about which statute actually applies to their situation. That confusion isn't a knock on anyone's intelligence. It's a design problem. Congress built two federal remedies that sound almost interchangeable, filed by two different populations, in two different courts, for two entirely different reasons — and then named them one digit apart. § 2255 and § 2241 get confused constantly, and getting the wrong one costs real time.
+It depends on whether he is trying to undo what the judge did, or fix what the Bureau of Prisons is doing now. Those are two different filings, and filing the wrong one costs months.
+
+Ask ten federal prisoners what a "habeas petition" gets you, and you'll probably get ten different answers, and at least half of them will be wrong about which statute actually applies to their situation. That confusion isn't a knock on anyone's intelligence. It's a design problem. Congress built two federal remedies that sound almost interchangeable, filed by two different populations, in two different courts, for two entirely different reasons, and then named them one digit apart. § 2255 and § 2241 get confused constantly, and getting the wrong one costs real time.
 
 Here's the distinction that actually matters: a [§ 2255 motion](/blog/what-is-a-2255-motion/) attacks the *validity* of a federal conviction or sentence — was it unconstitutional, was counsel ineffective, did the court lack jurisdiction. A § 2241 petition attacks the *execution* of a sentence that's already presumed valid — how it's being carried out, where, under what conditions, and for how long. One asks "should I have been convicted at all, or given this sentence." The other asks "given that I was, is the Bureau of Prisons handling my custody the way the law requires."
 

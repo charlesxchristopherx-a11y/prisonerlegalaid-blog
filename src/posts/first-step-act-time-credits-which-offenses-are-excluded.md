@@ -1,12 +1,12 @@
 ---
-title: "Which Offenses Disqualify You From First Step Act Time Credits?"
+title: "They Say His Charge Blocks His First Step Act Credits. Is That Right?"
 seoTitle: "Which Offenses Block First Step Act Time Credits?"
 description: "Some convictions block First Step Act time credits no matter how many programs he finishes. The actual list of excluded offenses, in plain terms."
 date: 2026-09-07
 category: "Federal Prison News · First Step Act"
 track: "post-conviction"
 hub: "first-step-act"
-answer: "First Step Act time credits are unavailable if you are serving a sentence for an offense on the exclusion list in 18 U.S.C. § 3632(d)(4)(D). The list is long and specific, and several entries apply only where the sentencing court made particular findings. A final order of removal separately bars applying earned credits."
+answer: "First Step Act time credits are unavailable to him if he is serving a sentence for an offense on the exclusion list in 18 U.S.C. § 3632(d)(4)(D). The list is long and specific, and several entries apply only where the sentencing court made particular findings. A final order of removal separately bars applying earned credits."
 faq:
   - q: "How do I know if my offense is excluded?"
     a: "The list is set out in 18 U.S.C. § 3632(d)(4)(D). Some entries apply to an offense generally; others apply only if the sentencing court made specific findings, such as that you were an organizer or leader. It must be checked against your actual judgment."
@@ -18,7 +18,9 @@ authorities:
   - cite: "18 U.S.C. § 3624(g)"
     url: "https://uscode.house.gov/us/usc/119-124/t18/s3624/"
 ---
-Successfully completing evidence-based recidivism-reduction programming or productive activities under the First Step Act earns [time credits](/blog/first-step-act-time-credits-explained/) — generally 10 days for every 30 days of participation, with an additional 5 days for people assessed at minimum or low recidivism risk who maintain that status. Those credits can be applied toward earlier transfer to prerelease custody or supervised release. But none of that matters if the underlying conviction falls on the statute's exclusion list.
+If staff have told your loved one that his charge blocks his First Step Act credits, check that against the actual list in the statute before you accept it. Here is where the list lives and how to read it.
+
+Successfully completing evidence-based recidivism-reduction programming or productive activities under the First Step Act earns [time credits](/blog/first-step-act-time-credits-explained/): generally 10 days for every 30 days of participation, with an additional 5 days for people assessed at minimum or low recidivism risk who maintain that status. Those credits can be applied toward earlier transfer to prerelease custody or supervised release. But none of that matters if the underlying conviction falls on the statute's exclusion list.
 
 ## Where the exclusion list actually lives
 
