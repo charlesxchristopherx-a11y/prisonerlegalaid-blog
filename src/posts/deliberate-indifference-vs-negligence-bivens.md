@@ -19,7 +19,7 @@ The Supreme Court established the governing constitutional standard in **Estelle
 
 ## For federal prisoners, deliberate indifference used to mean a Bivens claim
 
-In **Carlson v. Green**, 446 U.S. 14 (1980), the Supreme Court held that a federal prisoner's estate could bring a *[Bivens](/blog/ftca-vs-bivens-explained/)* damages action directly against individual federal officials for an Eighth Amendment medical-neglect claim — and, notably, that the mere existence of an FTCA remedy on the same facts didn't block it. The Court reasoned that Bivens and the FTCA were meant to work as **parallel remedies**, with Bivens actually offering real advantages FTCA lacks: individual officer liability, the possibility of punitive damages, a jury trial, and a uniform federal standard rather than one that shifts with state law.
+In **Carlson v. Green**, 446 U.S. 14 (1980), the Supreme Court held that a federal prisoner's estate could bring a *[Bivens](https://prisonerlegalaid.com/blog/ftca-vs-bivens-key-differences/)* damages action directly against individual federal officials for an Eighth Amendment medical-neglect claim — and, notably, that the mere existence of an FTCA remedy on the same facts didn't block it. The Court reasoned that Bivens and the FTCA were meant to work as **parallel remedies**, with Bivens actually offering real advantages FTCA lacks: individual officer liability, the possibility of punitive damages, a jury trial, and a uniform federal standard rather than one that shifts with state law.
 
 That was 1980. It is not where the law stands today.
 

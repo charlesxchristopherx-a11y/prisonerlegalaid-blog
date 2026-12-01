@@ -51,6 +51,11 @@ eleventyComputed:
 <section class="wrap" style="max-width:900px;padding:0 20px 40px">
   <p style="font-size:17px;line-height:1.75;color:#39414B;max-width:66ch">{{ hub.intro }}</p>
 
+
+  <div class="hub-next" style="margin:22px 0 0;padding:16px 18px;border-left:3px solid #14181f;background:#f6f7f9;max-width:66ch;font-size:16px;line-height:1.7">
+    <strong>What it costs.</strong> The case review is free. Document preparation is quoted after it, once we see the record; our <a href="/pricing/">pricing page</a> shows the ranges recent work has run, and the flat $149 record retrieval. <a href="/#contact">Request a free case review</a> or call the Family Help Line at <a href="tel:+17864085073">786-408-5073</a>.
+  </div>
+
   {% if hub.form %}
   <p style="margin:20px 0 0">
     <a class="btn-primary" href="{{ hub.form.href }}" download style="display:inline-block;background:#14181f;color:#fff;padding:11px 17px;border-radius:4px;text-decoration:none;font-size:15px;font-weight:600">{{ hub.form.label }}</a>
@@ -78,6 +83,16 @@ eleventyComputed:
     {% endfor %}
     {% if items.length == 0 %}<p style="color:#5b6470">Articles in this topic are being published on a rolling schedule.</p>{% endif %}
   </div>
+
+  {% if hub.faq %}
+  <h2 style="font-size:22px;margin:38px 0 12px">Common questions</h2>
+  <div class="hub-faq" style="max-width:66ch;font-size:17px;line-height:1.75;color:#39414B">
+  {% for f in hub.faq %}<h3 style="font-size:18px;margin:20px 0 6px">{{ f.q }}</h3><p>{{ f.a }}</p>
+  {% endfor %}</div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in hub.faq %}{"@type":"Question","name":{{ f.q | dump | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | dump | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+</script>
+  {% endif %}
 
   <h2 style="font-size:22px;margin:38px 0 12px">Other topics</h2>
   <p style="margin:0 0 6px;font-size:15px"><a href="/topics/">All topics &rarr;</a></p>

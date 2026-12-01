@@ -28,4 +28,4 @@ If you're trying to sort out whether a visitation restriction in your family's s
 
 **Keep reading**
 
-- [Can Guards Read Your Legal Mail?](/blog/can-guards-read-your-legal-mail/)
+- [Can Guards Read Your Legal Mail?](/blog/your-right-to-send-and-receive-mail/)

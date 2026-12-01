@@ -8,10 +8,16 @@ track: "post-conviction"
 hub: "2241"
 answer: "A § 2241 habeas petition challenges how a federal sentence is being carried out, such as sentence computation, good time or First Step Act credits, and disciplinary sanctions affecting his release date, rather than whether the conviction itself was valid. It is filed in the district where he is confined, not where he was sentenced."
 faq:
-  - q: "What is the difference between § 2241 and § 2255?"
-    a: "§ 2255 attacks the validity of the conviction or sentence and is filed in the sentencing court. § 2241 attacks the execution of the sentence — how the BOP is carrying it out — and is filed where you are confined."
-  - q: "Is there a deadline for a § 2241 petition?"
-    a: "Congress did not impose a one-year statute of limitations on § 2241 petitions the way it did for § 2255 and § 2254. Unreasonable delay can still hurt a petition, but there is no equivalent statutory clock."
+  - q: "What is the difference between a 2241 and a 2255?"
+    a: "A 2255 motion attacks whether the conviction or sentence is valid and is filed in the court that sentenced him. A 2241 petition attacks how the Bureau of Prisons is carrying out the sentence and is filed where he is confined."
+  - q: "Where does a 2241 petition get filed?"
+    a: "In the federal district court where he is physically confined, naming his immediate custodian, usually the warden, as the respondent. The Supreme Court set that rule in Rumsfeld v. Padilla."
+  - q: "Can a 2241 fix his credits or lost good time?"
+    a: "Those are the most common uses. Disputes over sentence credit, First Step Act time credits that affect release, and good conduct time taken away in discipline are challenges to how the sentence is carried out."
+  - q: "Is there a deadline for a 2241 petition?"
+    a: "Congress did not give 2241 petitions the one year statute of limitations that applies to 2255 and 2254 filings. Unreasonable delay can still hurt a petition."
+  - q: "Can he use a 2241 to get around the limits on a second 2255?"
+    a: "Generally no. In Jones v. Hendrix the Supreme Court held that the saving clause does not allow a 2241 just because a later statutory decision supports a claim he cannot raise in a second or successive 2255."
 authorities:
   - cite: "28 U.S.C. § 2241"
     url: "https://uscode.house.gov/us/usc/119-124/t28/s2241/"
@@ -28,19 +34,26 @@ Ask ten federal prisoners what a "habeas petition" gets you, and you'll probably
 
 Here's the distinction that actually matters: a [§ 2255 motion](/blog/what-is-a-2255-motion/) attacks the *validity* of a federal conviction or sentence — was it unconstitutional, was counsel ineffective, did the court lack jurisdiction. A § 2241 petition attacks the *execution* of a sentence that's already presumed valid — how it's being carried out, where, under what conditions, and for how long. One asks "should I have been convicted at all, or given this sentence." The other asks "given that I was, is the Bureau of Prisons handling my custody the way the law requires."
 
-## What § 2241 actually covers
+## What you can do this week
+
+- Write down where he is housed right now and the name of the warden. That decides which court a 2241 goes to.
+- Ask him for his sentence computation sheet and, if credits are the issue, his First Step Act time credit printout. Ask whether he has filed a [BP-9](/blog/what-is-a-bp-9/) about it, and keep copies of everything.
+- Decide which question you are asking: is the conviction or sentence itself wrong, or is the Bureau of Prisons carrying it out wrong? The first points to a [2255 motion](/blog/what-is-a-2255-motion/); the second to a 2241.
+- [Request a free case review](/#contact) to confirm the right filing before anything goes to court.
+
+## What a 2241 petition can fix
 
 The statute itself, 28 U.S.C. § 2241(c)(3), authorizes habeas relief for anyone "in custody in violation of the Constitution or laws or treaties of the United States." That's broad language, and courts have spent more than a century narrowing it into workable categories. For a federal prisoner, § 2241 is typically the right vehicle when the claim is about something the Bureau of Prisons is doing (or refusing to do) after sentencing — not about the sentence itself. Common examples include disputes over sentence-credit calculations, [First Step Act time credits](/blog/first-step-act-time-credits-explained/) that would affect prerelease custody or release, disciplinary proceedings that resulted in the loss of good-conduct time, parole-related custody calculations, and other alleged errors affecting the fact or duration of continued confinement. By contrast, ordinary complaints about security classification, a preferred institution, transfer, programming, medical care, or general living conditions are not automatically cognizable under § 2241. Many placement and classification decisions are discretionary, and claims that would not shorten or otherwise invalidate custody may require a different legal vehicle—or may not be judicially reviewable at all.
 
-The Supreme Court drew this line clearly in *Preiser v. Rodriguez*, 411 U.S. 475 (1973), holding that when a prisoner's claim is really about the fact or length of confinement — there, restoration of good-conduct-time credits that would speed up release — habeas is the proper and often exclusive federal vehicle, not a general civil rights suit. That distinction has done a lot of work in the decades since. It's the reason a BOP time-credit dispute belongs in a § 2241 petition rather than a lawsuit. Medical-treatment and other conditions-of-confinement claims ordinarily do not belong in habeas merely because they arise in prison. State or local prisoners may use 42 U.S.C. § 1983 when its requirements are met. Claims against federal officials require a separate remedial analysis; after the Supreme Court's recent *[Bivens](/blog/ftca-vs-bivens-explained/)* decisions, damages remedies against federal officers are sharply limited and should not be described as automatically available.
+The Supreme Court drew this line clearly in *Preiser v. Rodriguez*, 411 U.S. 475 (1973), holding that when a prisoner's claim is really about the fact or length of confinement — there, restoration of good-conduct-time credits that would speed up release — habeas is the proper and often exclusive federal vehicle, not a general civil rights suit. That distinction has done a lot of work in the decades since. It's the reason a BOP time-credit dispute belongs in a § 2241 petition rather than a lawsuit. Medical-treatment and other conditions-of-confinement claims ordinarily do not belong in habeas merely because they arise in prison. State or local prisoners may use 42 U.S.C. § 1983 when its requirements are met. Claims against federal officials require a separate remedial analysis; after the Supreme Court's recent *[Bivens](https://prisonerlegalaid.com/blog/ftca-vs-bivens-key-differences/)* decisions, damages remedies against federal officers are sharply limited and should not be described as automatically available.
 
-## Where you file it — and why that trips people up
+## Where it gets filed, and why that trips families up
 
 This is where § 2241 diverges sharply from § 2255 in a way that catches a lot of pro se litigants off guard. A § 2255 motion goes to the court that sentenced you, no matter where you're currently housed. A § 2241 petition goes to the federal district court where you are physically confined, naming your immediate custodian — ordinarily the warden of your facility — as the respondent.
 
 The Supreme Court made this rule explicit in *Rumsfeld v. Padilla*, 542 U.S. 426 (2004): for a habeas petition challenging present physical custody, the proper respondent is the warden, and the proper court is the district where the prisoner is confined. The Court was unsparing about why this rule exists and why it doesn't bend for sympathetic facts — it prevents forum shopping, and it keeps prisoners from suing high-ranking officials in whatever district happens to have favorable law. The prisoner's location when the petition is filed therefore matters greatly. A transfer after a properly filed petition does not ordinarily strip the original court of jurisdiction automatically, although it can create questions about substitution of the respondent, mootness, or the court's ability to enforce relief. The safest course is to identify the correct district and immediate custodian at filing and promptly notify the court of any later transfer. Filing in the wrong district, or naming the wrong official, is a recurring — and largely avoidable — reason a § 2241 petition gets dismissed before a judge ever looks at the merits.
 
-## The savings clause after *Jones v. Hendrix*
+## Why a 2241 is not a way around a 2255 (Jones v. Hendrix)
 
 Section 2255 contains what is commonly called the "saving clause," codified at § 2255(e). It permits resort to traditional habeas under § 2241 when the remedy provided by § 2255 is "inadequate or ineffective to test the legality of [the prisoner's] detention." That language is narrow, and the Supreme Court has now rejected one of the broadest uses prisoners previously tried to make of it.
 
@@ -52,7 +65,7 @@ Anyone considering the saving clause should use current law, not pre-*Jones* cir
 
 If you are considering a second or successive filing, the [second-or-successive gatekeeping rules](/blog/second-or-successive-motions-one-shot/) explain what § 2255(h) actually requires.
 
-## The practical stakes of getting the label wrong
+## What happens if the wrong one is filed
 
 None of this is academic housekeeping. A court may dismiss a mislabeled filing, transfer it, or in some circumstances consider whether it should be treated as a § 2255 motion. Before recharacterizing a pro se filing as the prisoner's first § 2255 motion, however, *Castro v. United States*, 540 U.S. 375 (2003), generally requires the court to notify the litigant, warn that the recharacterization can subject later motions to the second-or-successive restrictions, and provide an opportunity to withdraw or amend. The one-year § 2255 limitations period runs under § 2255(f)'s own statutory triggers; filing under the wrong label does not restart or create that clock, and time may continue to expire while the prisoner pursues the wrong remedy.
 

@@ -42,7 +42,7 @@ This matters even outside a tolling fight. If your motion sat in an outgoing mai
 
 ## What this looks like in practice
 
-If you believe mail delay affected your deadline, the pieces worth preserving are specific: the date you completed and handed over your motion, any request slips or cop-outs you submitted about outgoing [legal mail](/blog/can-guards-read-your-legal-mail/), any responses (or lack of response) from staff, and whatever your facility's own mail log shows. Equitable tolling is an exception courts apply narrowly, and it's decided on the specific record you can put in front of the judge — not on a general sense that the system was slow.
+If you believe mail delay affected your deadline, the pieces worth preserving are specific: the date you completed and handed over your motion, any request slips or cop-outs you submitted about outgoing [legal mail](/blog/your-right-to-send-and-receive-mail/), any responses (or lack of response) from staff, and whatever your facility's own mail log shows. Equitable tolling is an exception courts apply narrowly, and it's decided on the specific record you can put in front of the judge — not on a general sense that the system was slow.
 
 ---
 

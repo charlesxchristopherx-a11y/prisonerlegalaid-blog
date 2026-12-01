@@ -288,7 +288,7 @@ module.exports = [
 
   {
     slug: "pacer-records",
-    relatedPosts: ["how-to-request-medical-records-from-inside", "how-to-preserve-evidence-for-a-future-lawsuit", "can-you-record-or-document-what-happens-behind-bars"],
+    relatedPosts: ["how-to-preserve-evidence-for-a-future-lawsuit", "can-you-record-or-document-what-happens-behind-bars"],
     modified: "2026-09-04",
     label: "Getting court records",
     title: "Pulling PACER Court Records Without a Bill",

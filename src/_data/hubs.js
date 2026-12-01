@@ -20,6 +20,28 @@
 module.exports = [
   {
     key: "2255",
+    faq: [
+      {
+            "q": "How long does he have to file a 2255?",
+            "a": "In most cases one year from the day his conviction became final. If he did not appeal, that is usually 14 days after the judgment was entered; if he appealed and did not ask the Supreme Court to take the case, usually 90 days after the court of appeals ruled."
+      },
+      {
+            "q": "Can he file more than one 2255?",
+            "a": "Generally he gets one. A second needs permission from the court of appeals first, which is only available for strong new evidence of innocence or a new Supreme Court rule made to apply to older cases. That is why the first motion has to include every claim."
+      },
+      {
+            "q": "What can a 2255 raise?",
+            "a": "That his lawyer failed him in a way that changed the outcome, that the sentence was illegal, or that the conviction violated the Constitution or the court had no authority to impose it. It is not a second appeal."
+      },
+      {
+            "q": "Does it cost anything to file?",
+            "a": "There is no court filing fee for a 2255 motion, and the official form is AO 243. Our case review is free; document preparation is quoted after it, and our pricing page shows the ranges."
+      },
+      {
+            "q": "What if the motion is denied?",
+            "a": "He cannot appeal automatically. He first needs a certificate of appealability, which is granted only when he makes a substantial showing that a constitutional right was denied."
+      }
+],
     modified: "2026-10-18",
     slug: "2255-motions",
     label: "§ 2255 Motions",
@@ -63,6 +85,24 @@ module.exports = [
   },
   {
     key: "2241",
+    faq: [
+      {
+            "q": "What can a 2241 fix?",
+            "a": "How his sentence is being carried out: how it was calculated and which earlier jail time counts, First Step Act time credits that are missing or not applied, and good conduct time taken away at a disciplinary hearing that did not give him the process he was owed."
+      },
+      {
+            "q": "Where is it filed?",
+            "a": "In the federal district where he is being held right now, naming the warden of that prison. The filing fee is $5, or he can ask to proceed without paying. The official form is AO 242."
+      },
+      {
+            "q": "Does he have to use the BOP appeal process first?",
+            "a": "Courts almost always expect it. After an informal attempt with staff, it is usually a BP-9 to the warden within 20 calendar days, a BP-10 to the Regional Director within 20 days of that answer, and a BP-11 to the Central Office within 30 days of the regional answer."
+      },
+      {
+            "q": "Can a 2241 challenge the conviction itself?",
+            "a": "Generally not. Since Jones v. Hendrix in 2023, a 2241 cannot be used to attack the conviction or sentence just because a 2255 motion is too late or was already used."
+      }
+],
     modified: "2026-10-18",
     slug: "2241-habeas",
     label: "§ 2241 Habeas",
@@ -107,6 +147,24 @@ module.exports = [
   },
   {
     key: "2254",
+    faq: [
+      {
+            "q": "Does he have to go through state court first?",
+            "a": "Yes. Every claim has to be presented to the state courts, up through the highest state court that will hear it. A claim skipped in state court can be lost for good, with only narrow ways around it."
+      },
+      {
+            "q": "How long does he have?",
+            "a": "Usually one year from the day his state conviction became final on direct appeal. The clock pauses while a properly filed state post-conviction petition is pending, but time that passed before that petition was filed stays used up."
+      },
+      {
+            "q": "Why is being right not enough?",
+            "a": "If the state court decided the claim on its merits, a federal judge can step in only if that decision was contrary to, or an unreasonable application of, clearly established Supreme Court law, or rested on an unreasonable reading of the facts. A decision can be wrong without being unreasonable."
+      },
+      {
+            "q": "What does it cost to file?",
+            "a": "The filing fee is $5, or he can ask to proceed without paying. The official form is AO 241. Our case review is free, and our pricing page shows what document preparation has run."
+      }
+],
     modified: "2026-10-18",
     slug: "2254-habeas",
     label: "§ 2254 Habeas",
@@ -144,6 +202,24 @@ module.exports = [
   },
   {
     key: "compassionate-release",
+    faq: [
+      {
+            "q": "How does compassionate release start?",
+            "a": "With a written request to the warden. He can take it to court once the Bureau of Prisons denies it and he has finished appealing, or 30 days after the warden received it, whichever comes first."
+      },
+      {
+            "q": "What reasons can count?",
+            "a": "The Sentencing Commission lists medical reasons, age 65 or older with serious decline after serving at least 10 years or 75 percent of the sentence, family reasons such as the death or incapacity of his child's caregiver, and sexual abuse or serious physical abuse by prison staff."
+      },
+      {
+            "q": "Can a change in sentencing law be the reason?",
+            "a": "Not since May 2026. The Supreme Court held that a change Congress did not make retroactive cannot be the reason, alone or combined with others, and that arguments that the conviction was unlawful belong in a 2255 motion."
+      },
+      {
+            "q": "If he qualifies, will the judge release him?",
+            "a": "Not automatically. The judge still weighs the sentencing factors, including the offense, how he has done in prison and public safety. A clear release plan helps."
+      }
+],
     modified: "2026-10-18",
     slug: "compassionate-release",
     label: "Compassionate Release",
@@ -185,15 +261,60 @@ module.exports = [
   },
   {
     key: "first-step-act",
-    modified: "2026-09-04",
+    faq: [
+      {
+            "q": "How do First Step Act time credits work?",
+            "a": "Completing qualifying programs or productive activities generally earns 10 days of credit for every 30 days of participation, plus 5 more days for people assessed at minimum or low risk who keep that status. Credits can be applied toward earlier prerelease custody or supervised release."
+      },
+      {
+            "q": "Can his charge block the credits?",
+            "a": "Some can. The list of excluded offenses is in 18 U.S.C. § 3632(d)(4)(D), and some entries apply only if the court made specific findings, so it has to be checked against his actual judgment."
+      },
+      {
+            "q": "What if the BOP has his credits or date wrong?",
+            "a": "Start with the BOP's own appeal process, beginning with a BP-9, and keep copies. If that fails, a dispute over credits that were earned but not applied is a challenge to how the sentence is carried out, which is a 2241 petition."
+      },
+      {
+            "q": "Is the inmate locator date his real release date?",
+            "a": "Not always. It is a projection that can change as credits are applied or taken away, which our guide to the inmate locator date explains."
+      }
+],
+    modified: "2026-12-01",
     slug: "first-step-act",
     label: "First Step Act & BOP",
     crumb: "First Step Act",
     title: "First Step Act Credits: Is His Date Right?",
     description:
-      "How First Step Act time credits are earned and applied, which offenses are excluded, and what to do when the Bureau of Prisons miscalculates a release date.",
+      "He earned First Step Act credits but his date has not moved? How the credits work, which charges block them, and what to do when the BOP gets it wrong.",
     intro:
-      "First Step Act credits and BOP sentence computation determine when someone actually moves toward release. Disputes here are about the execution of a sentence, which generally makes them § 2241 territory rather than § 2255.",
+      "If he earned First Step Act credits and his release date has not moved, or staff say his charge blocks the credits, check it before you accept it. Here is how the credits are earned, which charges block them, and what to do when the Bureau of Prisons has his date wrong.",
+    body: `
+<h2>How the credits are earned</h2>
+<p>Completing qualifying programs or productive activities generally earns 10 days of credit for every 30 days of participation, with 5 more days for people assessed at minimum or low risk who keep that status. The credits can move him to prerelease custody or supervised release sooner. See <a href="/blog/first-step-act-time-credits-explained/">how the credits work</a>.</p>
+
+<h2>Charges that block the credits</h2>
+<p>Some convictions are excluded no matter how many programs he finishes. The list is written into the statute, and some entries apply only when the court made specific findings, so check it against his judgment rather than what staff say. See <a href="/blog/first-step-act-time-credits-which-offenses-are-excluded/">which offenses are excluded</a> and <a href="/blog/gun-charge-still-not-earning-credits/">when a gun charge is the reason</a>.</p>
+
+<h2>When his date does not move</h2>
+<ul>
+<li><a href="/blog/his-release-date-hasnt-moved/">He earned his credits. Why is he not home?</a></li>
+<li><a href="/blog/is-the-inmate-locator-date-real/">Is the inmate locator date his real release date?</a></li>
+<li><a href="/blog/credits-taken-after-one-write-up/">Credits taken after one write-up</a></li>
+<li><a href="/blog/why-only-part-of-his-54-days/">Why only part of his 54 days of good time</a></li>
+<li><a href="/blog/bop-camp-transfer-before-rrc-home-confinement/">Getting to a camp before halfway house or home confinement</a></li>
+</ul>
+
+<h2>Fixing it</h2>
+<p>Start with the BOP's own appeal process, beginning with <a href="/blog/what-is-a-bp-9/">a BP-9 to the warden</a>, and keep a copy of every form and every answer. If credits he earned are still not applied, that is a challenge to how his sentence is carried out, which is a <a href="/topics/2241-habeas/">§ 2241 petition</a>. If the problem is distance from home rather than credits, our <a href="/transfer-request/">free transfer request tool</a> prepares the request on the official BOP form.</p>
+
+<h2>What you can do this week</h2>
+<ol>
+<li>Ask him to request his First Step Act time credit assessment and his sentence computation from his case manager.</li>
+<li>Get a copy of his judgment and check the offense of conviction against the excluded list.</li>
+<li>If the numbers look wrong, he should file the BP-9 now, in writing, and keep a copy.</li>
+<li>Write down the date every form goes in and every answer comes back.</li>
+</ol>
+<p>The <a href="/checklists/fsa-time-credits/">First Step Act time credit checklist</a> shows how to build the record when the credits look wrong.</p>`,
     form: null
   }
 ];

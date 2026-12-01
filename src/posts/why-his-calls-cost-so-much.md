@@ -87,7 +87,7 @@ If the real question is not the phone bill but whether the Bureau is counting hi
 
 **There is a clock after that.** 47 C.F.R. § 1.718 says that when an informal complaint is not satisfied, a formal complaint will be treated as dating back to the informal one only if it is filed "within 6 months from the date of the carrier's response, or if no response has been filed, within 6 months of the due date for the response," refers to the informal complaint's date, and rests on the same cause of action. Miss that window and the earlier filing stops helping you.
 
-**Mail is still the cheapest thing you have.** A letter costs the price of a stamp. If his mail has been coming to him opened, read [what the rules require for legal mail](/blog/can-guards-read-your-legal-mail/).
+**Mail is still the cheapest thing you have.** A letter costs the price of a stamp. If his mail has been coming to him opened, read [what the rules require for legal mail](/blog/your-right-to-send-and-receive-mail/).
 
 **He may be afraid that complaining lands on him.** That fear is not irrational, and he should know where the line is. Start with [what happens when someone is punished for filing a grievance](/blog/can-you-be-punished-for-filing-a-grievance/).
 

@@ -30,5 +30,5 @@ If you've had a religious accommodation denied and want help putting together a 
 
 **Keep reading**
 
-- [Can Guards Read Your Legal Mail?](/blog/can-guards-read-your-legal-mail/)
+- [Can Guards Read Your Legal Mail?](/blog/your-right-to-send-and-receive-mail/)
 - [Your Right to Send and Receive Mail](/blog/your-right-to-send-and-receive-mail/)

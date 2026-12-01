@@ -55,6 +55,28 @@ export default {
     // If impressions for "legal brief meaning" start converting into /blog/
     // sessions that bounce, revert this line. The prior analysis is above so
     // the decision can be re-made on evidence rather than re-litigated blind.
+    // Consolidation 2026-12-01 (Chris: GO BLOG CLEANUP). Google had stopped indexing
+    // these pages ("Crawled - currently not indexed") and six of them are jail-conditions
+    // topics that belong to prisonerlegalaid.com's civil rights business, which has a
+    // matching page. Each 301 points at the closest genuinely relevant page. The source
+    // files are kept, not deleted, in archive/retired-posts-2026-12-01/ in this repo.
+    const CONSOLIDATED_REDIRECTS = {
+      "/blog/what-is-a-section-1983-claim/": "https://prisonerlegalaid.com/blog/do-i-have-a-1983-case/",
+      "/blog/what-is-qualified-immunity/": "https://prisonerlegalaid.com/blog/can-you-sue-a-jail-for-excessive-force/",
+      "/blog/ftca-vs-bivens-explained/": "https://prisonerlegalaid.com/blog/ftca-vs-bivens-key-differences/",
+      "/blog/can-guards-read-your-legal-mail/": "/blog/your-right-to-send-and-receive-mail/",
+      "/blog/how-to-document-a-use-of-force-incident-so-it-actually-holds-up/": "https://prisonerlegalaid.com/blog/my-son-was-beaten-by-guards-first-48-hours/",
+      "/blog/how-to-request-medical-records-from-inside/": "https://prisonerlegalaid.com/blog/how-to-get-medical-records-from-a-jail-or-prison/",
+      "/blog/reporting-abuse-know-your-rights-under-prea/": "https://prisonerlegalaid.com/blog/sexual-assault-in-custody-what-family-can-do/",
+    };
+    {
+      const p = url.pathname.endsWith("/") ? url.pathname : url.pathname + "/";
+      const target = CONSOLIDATED_REDIRECTS[p];
+      if (target) {
+        return Response.redirect(new URL(target, url.origin).toString(), 301);
+      }
+    }
+
     const LEGACY_REDIRECTS = {
       "/what-is-a-legal-brief/": "/blog/",
       "/confidentiality-legal-services-prisoners/": "/",
