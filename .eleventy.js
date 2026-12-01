@@ -121,6 +121,18 @@ module.exports = function (eleventyConfig) {
       if (tt.length > 60) console.warn(`SEO CHECK: title is ${tt.length} chars (max 60, use seoTitle) in ${where}`);
       if (/[\u2013\u2014]/.test(tt)) console.warn(`SEO CHECK: dash in title in ${where}`);
     }
+    // Body copy (added 2026-12-01, Chris's no-dash rule). Court language is exempt:
+    // blockquotes, <q>, and text inside quotation marks are skipped, as are forms,
+    // scripts, styles and comments.
+    const body = String(content)
+      .replace(/<(script|style|form|blockquote|q|nav|header|footer)\b[\s\S]*?<\/\1>/gi, " ")
+      .replace(/<!--[\s\S]*?-->/g, " ")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/&mdash;/g, "\u2014").replace(/&ndash;/g, "\u2013")
+      .replace(/\u201c[^\u201d]*\u201d/g, " ")
+      .replace(/"[^"\n]{3,}"/g, " ");
+    const bd = (body.match(/[\u2013\u2014]/g) || []).length;
+    if (bd) console.warn(`SEO CHECK: ${bd} dash(es) in body copy (outside quotes) in ${where}`);
   });
 
 

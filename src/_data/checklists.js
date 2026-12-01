@@ -28,14 +28,14 @@ module.exports = [
     description:
       "Step by step checklist for a § 2255 motion: the one-year clock, what the motion must contain, how many copies, and what happens after filing.",
     intro:
-      "A § 2255 motion is filed as a motion in your existing federal criminal case, not as a new lawsuit. That single fact drives most of what follows — including why there is no filing fee.",
+      "A § 2255 motion is filed as a motion in your existing federal criminal case, not as a new lawsuit. That single fact drives most of what follows, including why there is no filing fee.",
     form: { label: "Official § 2255 form (AO 243)", href: "/forms/AO_243.pdf" },
     sections: [
       {
         heading: "Before you draft anything",
         items: [
           "Confirm you were convicted in <strong>federal</strong> court. If you are in custody on a state judgment, § 2254 is your route, not § 2255.",
-          "Work out your one-year deadline under § 2255(f), which runs from the latest of four trigger dates — most often the date the judgment became final.",
+          "Work out your one-year deadline under § 2255(f), which runs from the latest of four trigger dates, most often the date the judgment became final.",
           "Check whether this would be a <strong>second or successive</strong> motion. If so, you need authorization from the court of appeals first under § 2255(h); filing in the district court without it wastes the filing.",
           "Decide whether your claim had to be raised on direct appeal. Claims that could have been raised and were not are generally defaulted absent cause and prejudice, or actual innocence."
         ]
@@ -43,8 +43,8 @@ module.exports = [
       {
         heading: "What Rule 2 requires the motion to contain",
         items: [
-          "<strong>Every</strong> ground for relief you have. Rule 2(b)(1) requires you to specify all grounds available to you — holding one back for later collides with the second-or-successive bar.",
-          "The facts supporting each ground, separately. Not conclusions — facts.",
+          "<strong>Every</strong> ground for relief you have. Rule 2(b)(1) requires you to specify all grounds available to you, holding one back for later collides with the second-or-successive bar.",
+          "The facts supporting each ground, separately. Not conclusions, facts.",
           "A statement of the relief you are asking the court to grant.",
           "Printed, typewritten, or legibly handwritten, and <strong>signed under penalty of perjury</strong> by you or someone authorized to sign for you.",
           "Rule 2(c) requires the motion to substantially follow the standard form. Use the official AO 243 rather than drafting from scratch."
@@ -56,7 +56,7 @@ module.exports = [
           "Rule 3(a): an <strong>original and two copies</strong> go to the clerk.",
           "There is no filing fee. Under 28 U.S.C. § 1914 the $350 civil fee attaches to civil actions and a $5 fee applies to habeas applications; a § 2255 motion is filed in the existing criminal case, so neither applies.",
           "Rule 3(b): the clerk dockets it in the criminal case in which the challenged judgment was entered, and serves the United States Attorney.",
-          "Rule 3(d) is the inmate-filing rule. A paper is timely if deposited in the institution's internal mail system by the deadline — the principle the Supreme Court set out in <em>Houston v. Lack</em>. Use the legal mail system and keep proof."
+          "Rule 3(d) is the inmate-filing rule. A paper is timely if deposited in the institution's internal mail system by the deadline, the principle the Supreme Court set out in <em>Houston v. Lack</em>. Use the legal mail system and keep proof."
         ]
       },
       {
@@ -87,7 +87,7 @@ module.exports = [
     description:
       "Checklist for a § 2241 petition on how the BOP is carrying out a sentence: the remedy deadlines to clear first, where to file, and who to name.",
     intro:
-      "A § 2241 petition challenges the <em>execution</em> of a sentence — time credits, computation, discipline — rather than whether the conviction is valid. Two things sink most of them before the merits: skipping the administrative remedy process, and filing in the wrong district.",
+      "A § 2241 petition challenges the <em>execution</em> of a sentence, time credits, computation, discipline, rather than whether the conviction is valid. Two things sink most of them before the merits: skipping the administrative remedy process, and filing in the wrong district.",
     form: { label: "Official § 2241 form (AO 242)", href: "/forms/AO_242.pdf" },
     sections: [
       {
@@ -103,7 +103,7 @@ module.exports = [
       {
         heading: "Where to file, and against whom",
         items: [
-          "File in the district where you are <strong>confined</strong> — not the district that sentenced you.",
+          "File in the district where you are <strong>confined</strong>, not the district that sentenced you.",
           "Name your immediate custodian, ordinarily the warden of your facility, as respondent. This is the immediate-custodian rule the Supreme Court applied in <em>Rumsfeld v. Padilla</em>.",
           "If you transfer facilities mid-case, tell the court promptly. Venue and the proper respondent can both change."
         ]
@@ -111,7 +111,7 @@ module.exports = [
       {
         heading: "Fee or in forma pauperis",
         items: [
-          "The filing fee on an application for a writ of habeas corpus is <strong>$5</strong> under 28 U.S.C. § 1914(a) — not the $350 civil fee.",
+          "The filing fee on an application for a writ of habeas corpus is <strong>$5</strong> under 28 U.S.C. § 1914(a), not the $350 civil fee.",
           "If you cannot pay it, file an in forma pauperis application with a certificate from the institution showing your account balance."
         ]
       },
@@ -126,7 +126,7 @@ module.exports = [
     authorities: [
       { cite: "28 U.S.C. § 2241", url: "https://uscode.house.gov/us/usc/119-124/t28/s2241/" },
       { cite: "28 U.S.C. § 1914 (filing fees)", url: "https://uscode.house.gov/us/usc/119-124/t28/s1914/" },
-      { cite: "28 C.F.R. §§ 542.13–542.18 (BOP Administrative Remedy Program)", url: "https://www.govinfo.gov/content/pkg/CFR-2024-title28-vol2/pdf/CFR-2024-title28-vol2-part542.pdf" },
+      { cite: "28 C.F.R. §§ 542.13 to 542.18 (BOP Administrative Remedy Program)", url: "https://www.govinfo.gov/content/pkg/CFR-2024-title28-vol2/pdf/CFR-2024-title28-vol2-part542.pdf" },
       { cite: "Rumsfeld v. Padilla, 542 U.S. 426 (2004)", url: "https://www.courtlistener.com/opinion/136999/rumsfeld-v-padilla/" },
       { cite: "Jones v. Hendrix, 599 U.S. 465 (2023)", url: "https://www.courtlistener.com/opinion/10049669/jones-v-hendrix/" }
     ]
@@ -157,13 +157,13 @@ module.exports = [
           "Rule 3(a): an original and two copies to the clerk, accompanied by either the filing fee <strong>or</strong> a motion for leave to proceed in forma pauperis.",
           "If you proceed in forma pauperis, Rule 3(a)(2) requires the § 1915 affidavit <strong>and</strong> a certificate from the warden or other appropriate officer showing the amount in your institutional account.",
           "The habeas filing fee is $5 under 28 U.S.C. § 1914(a).",
-          "Rule 3(d) is the inmate-filing rule — timely on deposit in the institution's internal mail system."
+          "Rule 3(d) is the inmate-filing rule, timely on deposit in the institution's internal mail system."
         ]
       },
       {
         heading: "Timing and exhaustion",
         items: [
-          "Rule 3(c): the time to file is governed by 28 U.S.C. § 2244(d) — the one-year AEDPA clock.",
+          "Rule 3(c): the time to file is governed by 28 U.S.C. § 2244(d), the one-year AEDPA clock.",
           "A properly filed state post-conviction application tolls that clock while it is pending. An improperly filed one does not.",
           "Exhaust your state remedies first: give the state's highest available court a fair opportunity to rule on each claim before bringing it here."
         ]
@@ -172,7 +172,7 @@ module.exports = [
         heading: "The standard you will be held to",
         items: [
           "Under § 2254(d), relief on a claim adjudicated on the merits in state court requires showing the decision was contrary to, or an unreasonable application of, clearly established Supreme Court law, or based on an unreasonable determination of the facts.",
-          "A state court being <em>wrong</em> is not the test. The test is whether it was unreasonable — a materially higher bar.",
+          "A state court being <em>wrong</em> is not the test. The test is whether it was unreasonable, a materially higher bar.",
           "To appeal a denial you need a certificate of appealability under § 2253(c)."
         ]
       }
@@ -201,7 +201,7 @@ module.exports = [
         heading: "Clear the exhaustion gate",
         items: [
           "Submit a request to the <strong>warden</strong> of your facility asking the Bureau of Prisons to file a motion on your behalf. Date it and keep a copy.",
-          "You may then file your own motion once you have <strong>either</strong> fully exhausted all administrative rights to appeal the BOP's failure to bring a motion, <strong>or</strong> 30 days have lapsed from the warden's receipt of your request — whichever is earlier.",
+          "You may then file your own motion once you have <strong>either</strong> fully exhausted all administrative rights to appeal the BOP's failure to bring a motion, <strong>or</strong> 30 days have lapsed from the warden's receipt of your request, whichever is earlier.",
           "That 30-day path is the shorter one in most cases. Track the receipt date carefully; it is what the clock runs from."
         ]
       },
@@ -209,17 +209,17 @@ module.exports = [
         heading: "Two arguments that no longer work",
         items: [
           "<strong>Do not argue your conviction is invalid.</strong> In <em>Fernandez v. United States</em> (May 28, 2026), the Court held that the supposed invalidity of a conviction is not among the extraordinary and compelling reasons justifying compassionate release; a prisoner attacking the conviction must proceed under § 2255.",
-          "<strong>Do not rest on a nonretroactive change in sentencing law.</strong> In <em>Rutherford v. United States</em> (same day), the Court held that a disparity created by a nonretroactive change — by itself or combined with other factors — cannot make a prisoner eligible, and that the Sentencing Commission's policy statement is invalid to the extent it says otherwise.",
+          "<strong>Do not rest on a nonretroactive change in sentencing law.</strong> In <em>Rutherford v. United States</em> (same day), the Court held that a disparity created by a nonretroactive change, by itself or combined with other factors, cannot make a prisoner eligible, and that the Sentencing Commission's policy statement is invalid to the extent it says otherwise.",
           "Both decisions are about the <em>type</em> of argument, not the severity of your circumstances. A genuine, personal extraordinary-and-compelling reason is still a live claim."
         ]
       },
       {
         heading: "Build the record",
         items: [
-          "Gather documentation for the reason you are actually asserting — medical records, provider statements, family circumstance documentation — rather than describing it in the motion alone.",
+          "Gather documentation for the reason you are actually asserting, medical records, provider statements, family circumstance documentation, rather than describing it in the motion alone.",
           "Address the § 3553(a) factors directly. The court must consider them, and a motion that ignores them leaves the government's strongest response unanswered.",
           "Include a concrete release plan: where you would live, who you would live with, what you would do.",
-          "Attach your exhaustion proof — the dated request to the warden and any response."
+          "Attach your exhaustion proof, the dated request to the warden and any response."
         ]
       }
     ],
@@ -240,7 +240,7 @@ module.exports = [
     description:
       "How to challenge a BOP time credit calculation: what he should be earning, the administrative remedy steps, and when it becomes a § 2241 petition.",
     intro:
-      "Time-credit disputes are the most common § 2241 issue, and the most commonly mishandled. The calculation is the BOP's to make in the first instance — which is why the administrative record you build matters more than the argument you eventually write.",
+      "Time-credit disputes are the most common § 2241 issue, and the most commonly mishandled. The calculation is the BOP's to make in the first instance, which is why the administrative record you build matters more than the argument you eventually write.",
     form: { label: "Official § 2241 form (AO 242)", href: "/forms/AO_242.pdf" },
     sections: [
       {
@@ -256,7 +256,7 @@ module.exports = [
         heading: "Build the paper record",
         items: [
           "Request your individualized needs plan, program review reports, and sentence computation. Ask in writing.",
-          "Identify the specific discrepancy — days, dates, and which programs are unaccounted for. A general complaint that the number is wrong will not survive.",
+          "Identify the specific discrepancy, days, dates, and which programs are unaccounted for. A general complaint that the number is wrong will not survive.",
           "Keep every dated copy. The administrative record is what a district court will look at."
         ]
       },
@@ -265,7 +265,7 @@ module.exports = [
         items: [
           "Informal resolution, then <strong>BP-9</strong> to the Warden within 20 calendar days of the basis for the request.",
           "<strong>BP-10</strong> to the Regional Director within 20 calendar days of the Warden's signed response.",
-          "<strong>BP-11</strong> to the General Counsel within 30 calendar days of the Regional Director's signed response — the final administrative appeal.",
+          "<strong>BP-11</strong> to the General Counsel within 30 calendar days of the Regional Director's signed response, the final administrative appeal.",
           "If a level does not respond within its time (20 / 30 / 40 days), note that in writing and proceed. Do not simply wait."
         ]
       },
@@ -281,7 +281,7 @@ module.exports = [
     authorities: [
       { cite: "18 U.S.C. § 3632(d)(4) (earning time credits)", url: "https://uscode.house.gov/us/usc/119-124/t18/s3632/" },
       { cite: "18 U.S.C. § 3624(g) (prerelease custody)", url: "https://uscode.house.gov/us/usc/119-124/t18/s3624/" },
-      { cite: "28 C.F.R. §§ 542.13–542.18 (BOP Administrative Remedy Program)", url: "https://www.govinfo.gov/content/pkg/CFR-2024-title28-vol2/pdf/CFR-2024-title28-vol2-part542.pdf" },
+      { cite: "28 C.F.R. §§ 542.13 to 542.18 (BOP Administrative Remedy Program)", url: "https://www.govinfo.gov/content/pkg/CFR-2024-title28-vol2/pdf/CFR-2024-title28-vol2-part542.pdf" },
       { cite: "28 U.S.C. § 2241", url: "https://uscode.house.gov/us/usc/119-124/t28/s2241/" }
     ]
   },
@@ -295,34 +295,34 @@ module.exports = [
     description:
       "How to get federal docket sheets and court filings through PACER: what it costs, the quarterly waiver that makes most use free, and what's always free.",
     intro:
-      "Post-conviction work runs on the record. This guide is written for the person on the outside doing the retrieving — PACER is a public website, and it is not reachable from inside a facility.",
+      "Post-conviction work runs on the record. This guide is written for the person on the outside doing the retrieving, PACER is a public website, and it is not reachable from inside a facility.",
     form: null,
     sections: [
       {
         heading: "What it costs",
         items: [
           "$0.10 per page for electronic access to case documents, docket sheets, and case-specific reports.",
-          "Most documents are <strong>capped at $3.00</strong> — the equivalent of 30 pages — no matter how long the document is.",
+          "Most documents are <strong>capped at $3.00</strong>, the equivalent of 30 pages, no matter how long the document is.",
           "The cap does <strong>not</strong> apply to name-search results, reports that are not case-specific, or transcripts.",
           "For PDFs, one PDF page is one billable page. For HTML, billing is computed by size, at 4,320 bytes per billable page.",
           "Audio files of hearings are $2.40 per file."
         ]
       },
       {
-        heading: "The quarterly waiver — this is the important one",
+        heading: "The quarterly waiver, this is the important one",
         items: [
           "If your account accrues <strong>$30 or less in a quarterly billing cycle, the fees are waived entirely</strong> for that quarter.",
-          "Ordinary case-file retrieval — a docket sheet and a handful of documents — usually lands inside the waiver.",
+          "Ordinary case-file retrieval, a docket sheet and a handful of documents, usually lands inside the waiver.",
           "Practical consequence: pulling one case's docket and its key filings will typically cost nothing. Broad name searching is what generates real bills, because search results are billed per results page with no cap."
         ]
       },
       {
         heading: "What is free regardless",
         items: [
-          "Written judicial <strong>opinions</strong> are free — no fee is charged for access to them.",
+          "Written judicial <strong>opinions</strong> are free, no fee is charged for access to them.",
           "Viewing case information or documents at a courthouse public-access terminal is free.",
           "Parties in a case, <strong>including pro se litigants</strong>, receive one free electronic copy of documents filed electronically in their own case via the notice of electronic filing.",
-          "Courts may exempt individuals or classes from fees — including indigent persons — on application."
+          "Courts may exempt individuals or classes from fees, including indigent persons, on application."
         ]
       },
       {
