@@ -1,6 +1,6 @@
 # PROJECT_STATE — prisonerlegalaid-blog
 
-_Updated: 2026-11-28 by the joined Claude session, transfer request federal vs state routing_
+_Updated: 2026-12-10 by the joined Claude session, side-branch production deploy fixed_
 
 ## Status
 CLAIM-008 homepage case-review heading rename is live on main in merge commit `7250fafc4701e1f48dff48c6d9b3845e11b61701`. Local build and exact output checks passed 2026-09-09. The requested cross-repository `claude/00-IN-FLIGHT.md` ledger is not present locally or in the related repository's `origin/main` history.
@@ -12,7 +12,18 @@ CLAIM-008 homepage case-review heading rename is live on main in merge commit `7
 prisonerlegalaid-com repo at the same path). Rewritten 2026-10-09 for the single joined Claude
 session; the 09-12 version is archived. Read it before starting anything.
 
+## 🔴 DEPLOY RULE (2026-12-10) — ONLY `main` GOES LIVE
+Cloudflare Workers Builds deploys this site. Since 2026-12-10 the "Deploy non-production branches"
+trigger runs `npx wrangler versions upload` (a preview only, live site untouched). Before that it ran
+`npx wrangler deploy`, so ANY pushed branch replaced the live site. On 2026-12-10 05:36 UTC a side
+branch cut from the Dec 4 commit went live and took the Dec 7 and Dec 8 articles down for ~10 hours.
+- Never set that trigger's deploy command back to `npx wrangler deploy`.
+- Never run `wrangler deploy` from any branch except an up-to-date `main`.
+- A side branch must be cut from the current `origin/main`, not from a stale shallow clone.
+Record: claude/00-RECORD-2026-12-10-side-branch-took-blog-live.md in the Project.
+
 ## Recently completed (last 7 days)
+- SIDE-BRANCH PRODUCTION DEPLOY FIXED - 2026-12-10, joined Claude session, on Chris's instruction. Root cause: Cloudflare non-production trigger used `wrangler deploy`. Changed to `wrangler versions upload` on BOTH sites (.blog trigger 3e189270, .com trigger 97656e40). Rebuilt main (Cloudflare build 5c1cf714, live version 7c8f81e2); both articles 200 again, live link check PASS.
 - SEO PASS 5 D (dash sweep) + C (case promo), 2026-12-01, Chris GO. Em and en dashes removed from all body copy except inside quotation marks, blockquotes, forms, code and comments; numeric ranges became "X to Y". .eleventy.js SEO CHECK now also counts dashes in rendered body copy (quotes exempt) and warns per page; build currently reports zero. .com only: fb_post copy added to the ten queued case articles (the Facebook workflow posts it two a day).
 - SEO PASS 5 (Chris GO A to D, 2026-12-01). A1: 7 Google-rejected pages 301 to their closest match (6 to prisonerlegalaid.com, legal mail to /blog/your-right-to-send-and-receive-mail/) via CONSOLIDATED_REDIRECTS in worker/index.js; sources kept in archive/retired-posts-2026-12-01/; 16 inbound links repointed. A2: the-one-year-clock-2254-habeas-deadline, what-is-a-2241-habeas-petition, actual-innocence-gateway-claims-schlup-v-delo, first-step-act-time-credits-which-offenses-are-excluded rebuilt (family headings, What you can do this week, 5 FAQs each; no new law). B: hub.njk gains cost box and FAQ + FAQPage schema; hubs.js FAQs for all five hubs; First Step Act hub body written.
 - SEO PASS 4 (site-wide assessment fixes) - 2026-11-30, joined Claude session. .com: medical records guide seoTitle "How to Get His Medical Records From a Jail or Prison"; Pro Se Plan linked from 4 grievance guides. .blog: "What it costs" line linking /pricing/ on 16 post-conviction articles (pricing had zero article links); links to the two articles Google has not crawled (pleaded-guilty-lawyer-misled-him, husband-lost-his-appeal-is-it-over). Assessment: claude/SEO-SITE-ASSESSMENT-2026-11-30.md in the Project.
