@@ -1,11 +1,11 @@
 ---
-title: "Your Right to Send and Receive Mail"
+title: "They Keep Holding Our Letters. What Mail Can He Get?"
 description: "Ordinary mail gets less protection than legal mail, but a facility still needs a reason to restrict it. What the law allows, and what crosses the line."
 date: 2026-07-30
 category: "Know Your Rights"
 track: "inside-rights"
 ---
-Mail is one of the last direct threads connecting someone inside to the people who love them, which is exactly why it can feel so gutting when a letter gets rejected, returned, or just disappears. Families often assume that any mail rule the facility enforces must be legal simply because the facility is enforcing it. That's not automatically true. Prisons and jails can restrict mail, but the restriction has to actually connect to a legitimate reason, it can't just be arbitrary, and it can't exist because a particular staff member doesn't like what's being said.
+You write to him every week, and lately the letters come back, get rejected, or never arrive. Mail is one of the last direct threads between him and the people who love him, which is exactly why it feels so gutting when it is stopped. Families often assume that any mail rule the facility enforces must be legal simply because the facility is enforcing it. That is not automatically true. Prisons and jails can restrict mail, but the restriction has to connect to a legitimate reason. It cannot be arbitrary, and it cannot exist because a particular staff member does not like what is being said. If it is books or magazines you send that keep coming back, our guide to [books being sent back](https://prisonerlegalaid.com/blog/prison-sending-back-books-i-mail/) covers your own rights as the sender.
 
 The legal foundation here starts with Procunier v. Martinez, a 1974 Supreme Court case holding that mail regulation has to serve a substantial government interest, things like security, order, or rehabilitation, and can't go further than necessary to protect that interest. Later, Turner v. Safley in 1987 built out a broader standard that now shapes how courts evaluate most prison regulations, including mail rules: a regulation is generally valid if it's reasonably related to a legitimate penological interest. That's a real standard with actual content, not just a rubber stamp for whatever a facility decides to do. Courts weigh things like whether there's a rational connection between the rule and the stated interest, whether there are alternative ways for the person to exercise the right, and whether the rule is an exaggerated response to the concern rather than a proportionate one.
 

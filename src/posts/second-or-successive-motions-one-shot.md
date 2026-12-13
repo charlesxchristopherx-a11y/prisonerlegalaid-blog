@@ -1,5 +1,5 @@
 ---
-title: "Can You File a Second § 2255 Motion After the First Is Denied?"
+title: "Can He File a Second § 2255 After the First Is Denied?"
 seoTitle: "Can He File a Second § 2255 After the First Is Denied?"
 description: "Federal prisoners usually get one § 2255 motion. A second one needs an appeals court's permission before a district judge can even look at it."
 date: 2026-08-14

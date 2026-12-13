@@ -1,11 +1,11 @@
 ---
-title: "Can You Record or Document What Happens Behind Bars?"
+title: "He Wants to Prove What Is Happening Inside. How Can He?"
 description: "Recording devices are almost never allowed inside. What written notes can do instead, and why a same-day note often holds up better."
 date: 2026-07-30
 category: "Know Your Rights"
 track: "inside-rights"
 ---
-People picture evidence the way TV shows it, a phone pulled out at just the right moment, video that settles the argument instantly. That's not how it works inside. Recording devices are almost never allowed in a facility, and getting caught with one, even an improvised one, is its own disciplinary problem on top of whatever you were trying to document. So the real question isn't whether you can record something. It's what actually holds up when you can't, and the answer is written, contemporaneous documentation, notes made close in time to the event, specific enough that they read as credible months or years later when it actually matters.
+He tells you something happened inside, and your first thought is that he needs proof: a photo, a video, something that settles it. That is not how it works in a jail or prison. Recording devices are almost never allowed in a facility, and getting caught with one, even an improvised one, is its own disciplinary problem on top of whatever he was trying to document. So the real question is what holds up when he cannot record, and the answer is written, contemporaneous notes made close in time to the event, specific enough to read as credible months or years later. You can help from outside: keep your own dated notes of every call, keep every letter he sends, and write down what he tells you the day he tells you. The rest of this page is written to him, so you can share it.
 
 There's a legal reason recording is off the table that goes beyond simple security policy. Under Hudson v. Palmer (1984), the Supreme Court held that people in custody don't have a reasonable expectation of privacy in their cells, which cuts against residents on the recording question in an important way: facilities can search, monitor, and restrict activity in ways that would be flatly unconstitutional outside prison walls. That same reduced privacy interest is part of why courts have generally upheld strict facility control over recording devices, the security interest in controlling what gets captured and how it might circulate is treated as substantial, and restrictions on it get evaluated under a deferential standard, the kind of "reasonably related to a legitimate penological interest" test laid out in Turner v. Safley (1987) for prison regulations generally.
 

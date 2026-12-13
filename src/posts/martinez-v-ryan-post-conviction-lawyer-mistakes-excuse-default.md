@@ -1,5 +1,5 @@
 ---
-title: "Can Your Post-Conviction Lawyer's Mistake Excuse a Lost Claim?"
+title: "His Post-Conviction Lawyer Missed It. Is the Claim Lost?"
 seoTitle: "Can a Post-Conviction Lawyer's Mistake Excuse a Lost Claim?"
 description: "A claim not raised at the right stage is usually lost for good. Martinez v. Ryan made one narrow exception, and it reaches less far than people think."
 date: 2026-09-06

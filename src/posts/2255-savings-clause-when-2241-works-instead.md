@@ -1,5 +1,5 @@
 ---
-title: "When Can You File § 2241 Instead of § 2255? The Savings Clause"
+title: "When Can He File § 2241 Instead of § 2255?"
 seoTitle: "When Can He File § 2241 Instead of § 2255?"
 description: "A § 2255 motion is usually the only way to challenge a federal conviction. When the narrow savings clause allows § 2241 instead, and when it doesn't."
 date: 2026-09-03

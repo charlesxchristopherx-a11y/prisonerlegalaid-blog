@@ -1,11 +1,11 @@
 ---
-title: "Your Right to Practice Religion Behind Bars"
+title: "They Will Not Let Him Practice His Faith Inside. Can They?"
 description: "RLUIPA requires a strong reason to restrict religious practice in custody. What 'compelling interest' and 'least restrictive means' mean in practice."
 date: 2026-07-30
 category: "Religious Rights"
 track: "inside-rights"
 ---
-A lot of people assume that once you're incarcerated, your religious practice becomes whatever the facility decides it can be bothered to allow. That's not the legal standard, and it's worth knowing the difference, because facilities sometimes act like it is anyway. Congress passed a law specifically because ordinary constitutional protection wasn't cutting it for people in custody: the Religious Land Use and Institutionalized Persons Act, known as RLUIPA. It sets a genuinely high bar for facilities that want to restrict how you worship, eat according to your faith, or gather for services, higher than most people, including some staff, realize.
+He tells you the facility will not let him pray the way his faith requires, will not serve the meals it calls for, or cancelled the services he relies on. A lot of people assume that once someone is incarcerated, religious practice becomes whatever the facility decides it can be bothered to allow. That is not the legal standard, even when a facility acts like it is. Congress passed a law specifically because ordinary constitutional protection was not doing enough for people in custody: the Religious Land Use and Institutionalized Persons Act, known as RLUIPA. It sets a high bar for a facility that wants to restrict how a person worships, eats according to his faith, or gathers for services, higher than most people, including some staff, realize. The rest of this page is written to him, so you can share it on your next call or in a letter.
 
 Here's how the standard actually works. Under RLUIPA, if a facility's rule or practice substantially burdens your sincerely held religious exercise, the facility has to show two things: that the restriction serves a compelling governmental interest, and that it's using the least restrictive means available to serve that interest. That's not "we have a policy" or "it's easier this way." Compelling interest is a demanding legal phrase, think institutional safety, not institutional convenience. And even if the facility can point to a real safety concern, it still has to show there wasn't a less restrictive way to handle it. That second part is where a lot of facility decisions actually fall apart, because "we could accommodate this if we changed the schedule" is very different from "there's no safe way to accommodate this at all."
 
