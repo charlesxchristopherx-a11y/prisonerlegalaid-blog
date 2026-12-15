@@ -20,6 +20,7 @@
       <input type="hidden" name="_subject" value="New Writ Large intake — Prisoner Legal Aid">
       <input type="hidden" name="form_type" value="Writ Large Document Services">
       <input type="hidden" name="source_page" value="{{ page.url }}">
+      {% if not intake_in_cta %}{% set intake_lead = "Rather talk to someone now?" %}{% set intake_style = "font-size:15px;line-height:1.7;margin:0 0 16px" %}{% include "intake-line.njk" %}{% endif %}
 
       <label for="cb_name">Full name *</label>
       <input id="cb_name" name="name" required autocomplete="name">

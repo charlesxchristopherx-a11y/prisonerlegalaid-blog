@@ -1,0 +1,4 @@
+{#- Client Intake Line sentence, shared by every .blog placement. Follows src/_data/phones.js. -#}
+{%- if phones.customerServiceLine -%}
+<p class="intake-line"{% if intake_style %} style="{{ intake_style }}"{% endif %}><strong>{{ intake_lead | default("Ready to start his case?") }}</strong> Call the Client Intake Line at <a href="tel:+16452313957,101" data-call="intake">(645) 231-3957 ext. 101</a>. {{ phones.intakeHours }}</p>
+{%- endif -%}
