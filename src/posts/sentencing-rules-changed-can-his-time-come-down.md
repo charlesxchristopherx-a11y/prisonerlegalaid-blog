@@ -60,7 +60,7 @@ Have him send an inmate request to his unit team asking for his current sentence
 
 Write to the Federal Public Defender for the district where he was sentenced and ask whether that office is reviewing cases under the amendment. 28 U.S.C. 994(o) names "a representative of the Federal Public Defenders" among the bodies that report to the Commission on how the guidelines are working.
 
-If you want someone to read those three documents alongside you, [request a free case review](/#contact). We prepare the paperwork and connect families with independent civil rights attorneys. There is more on what relatives outside can do in [how can our family help with his case](/blog/how-families-help-a-habeas-case/).
+If you want someone to read those three documents alongside you, [request a free case review](/start/). We prepare the paperwork and connect families with independent civil rights attorneys. There is more on what relatives outside can do in [how can our family help with his case](/blog/how-families-help-a-habeas-case/).
 
 ## What the law actually requires
 

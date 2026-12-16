@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: "Start Your Free Case Review | Writ Large"
+description: "Start a free case review for a federal 2255, 2241, compassionate release or appeal. Call 786-408-5073, 24/7, or send the short form."
+permalink: /start/
+pageModified: 2026-12-15
+---
+{#- Added 2026-12-15 at Chris's instruction. The mobile bar's "Free review" button used to
+    point at /#contact, which landed on the YouTube videos: the homepage jumped to the form,
+    then the late-loading videos pushed the form ~2,300px down. This page holds only the
+    ways to reach us, so every "start your case" link can land somewhere that works. -#}
+<div class="page-head start-head">
+  <div class="wrap" style="max-width:720px">
+    <p class="eyebrow">Free case review</p>
+    <h1>Tell us what's going on.</h1>
+    <p class="sub">Call now and talk to us, or send the short form below. The review is free.</p>
+    <div class="start-calls">
+      <a class="start-call primary" href="tel:+17864085073">Call now, 24/7<small>786-408-5073</small></a>
+      {% if phones.customerServiceLine %}<a class="start-call" href="tel:+16452313957,101" data-call="intake">Client Intake Line<small>(645) 231-3957 ext. 101</small></a>{% endif %}
+    </div>
+  </div>
+</div>
+
+{% set ctaHeading = "Request a free case review" %}
+{% set ctaBlurb = "Tell us what you are facing and we will follow up. There is no charge for the review." %}
+{% set intake_in_cta = true %}
+{% include "conversion-block.njk" %}
+
+<style>
+.start-head{padding:36px 0 28px}
+.start-head + .cta-block{padding-top:28px}
+.start-calls{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.start-call{flex:1 1 220px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:12px 18px;background:var(--navy-deep);color:#fff;text-decoration:none;font-weight:700;font-size:17px;line-height:1.2;text-align:center}
+.start-call.primary{background:var(--stamp)}
+.start-call small{display:block;font-weight:400;font-size:14px;opacity:.9;margin-top:4px}
+</style>

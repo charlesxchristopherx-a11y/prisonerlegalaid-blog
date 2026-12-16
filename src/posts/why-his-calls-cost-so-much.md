@@ -53,7 +53,7 @@ So this week there is something concrete to do. Find out what his provider charg
 
 **Write it down and send it.** Put the numbers in a short written request to the provider, asking it to explain each charge against the rule. Send it by certified mail and keep a copy of everything, including the rate page as it looked on the day you printed it.
 
-If you want another set of eyes on what you are holding before you send anything, [request a free case review](/#contact).
+If you want another set of eyes on what you are holding before you send anything, [request a free case review](/start/).
 
 ## What the rule actually says
 

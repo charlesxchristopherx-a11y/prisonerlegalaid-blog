@@ -40,7 +40,7 @@ Then ask him for his last two risk and needs assessments. Those two pieces of pa
 
 Then he files, and he has to be the one who does it. The Bureau's regulation says you may help, then says plainly that you cannot send it: "An inmate may also obtain assistance from outside sources, such as family members or attorneys. However, no person may submit a Request or Appeal on the inmate's behalf." 28 C.F.R. § 542.16(a). So you gather, you type, you mail him copies by certified mail, you keep the calendar. He signs and submits. Anyone who says they will file it for him is confused or selling you something.
 
-If you want help putting that paperwork together, [send us a message](/#contact) or call Charles Christopher at 786-408-5073.
+If you want help putting that paperwork together, [send us a message](/start/) or call Charles Christopher at 786-408-5073.
 
 ## What the law actually requires
 
@@ -85,4 +85,4 @@ One issue per form. Keep it to the date and nothing else.
 
 Start with the computation sheet and the last two assessments. They tell you which of the three problems you actually have, and that changes what he files and when.
 
-When you have them, [send us a message](/#contact) or call Charles Christopher at 786-408-5073 and bring the dates. We prepare the paperwork and connect families with independent civil rights attorneys. More here: [all articles on the First Step Act](/topics/first-step-act/).
+When you have them, [send us a message](/start/) or call Charles Christopher at 786-408-5073 and bring the dates. We prepare the paperwork and connect families with independent civil rights attorneys. More here: [all articles on the First Step Act](/topics/first-step-act/).

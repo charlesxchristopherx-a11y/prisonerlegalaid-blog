@@ -33,7 +33,7 @@ Successfully completing evidence-based recidivism-reduction programming or produ
 - Get a copy of his judgment. The offense of conviction on that page is what gets checked against the list, not the charge staff mention.
 - Ask him to request his First Step Act time credit assessment and sentence computation from his unit team, and keep copies.
 - If staff say his charge blocks credits, ask them in writing which provision of the list they are relying on.
-- [Request a free case review](/#contact). If credits he earned are not being applied, that is a challenge to how his sentence is carried out, which our [2241 guide](/blog/what-is-a-2241-habeas-petition/) explains.
+- [Request a free case review](/start/). If credits he earned are not being applied, that is a challenge to how his sentence is carried out, which our [2241 guide](/blog/what-is-a-2241-habeas-petition/) explains.
 
 ## Where the list of blocked charges is
 

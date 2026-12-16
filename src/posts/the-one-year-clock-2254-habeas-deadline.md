@@ -37,7 +37,7 @@ Of all the deadlines in post-conviction practice, none gets more people in troub
 - Find the date his direct appeal ended. The state appellate court's docket shows it, and so does the last order he received.
 - Make a list of every state filing after that: what was filed, the date it was filed, and the date and result of each ruling. Keep copies of every order.
 - Do not assume a state filing paused the clock. Whether it did depends on whether it was properly filed, which is below.
-- Put the dates in front of someone who works with these deadlines before anything is filed. [Request a free case review](/#contact), or use our [case file checklist](/case-file-checklist/) to gather what a reviewer needs.
+- Put the dates in front of someone who works with these deadlines before anything is filed. [Request a free case review](/start/), or use our [case file checklist](/case-file-checklist/) to gather what a reviewer needs.
 
 ## When his one year actually starts
 

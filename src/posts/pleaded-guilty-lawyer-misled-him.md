@@ -48,7 +48,7 @@ Start with the paper. Write to his trial lawyer and ask, in writing, for the com
 
 Then get his own account down while he still remembers it in detail. Have him write out, in his own words and signed, what his lawyer told him: the words themselves, the date, where the conversation happened, who else heard it, and what he understood he was agreeing to. If a relative or a friend sat in on a meeting, or heard the lawyer say it on the phone, have that person write and sign a short statement too. None of that is busy work. It is the difference between a claim a judge can act on and one he cannot.
 
-If you want someone to read what you have gathered, [request a free case review](/#contact).
+If you want someone to read what you have gathered, [request a free case review](/start/).
 
 ## What the law actually requires
 

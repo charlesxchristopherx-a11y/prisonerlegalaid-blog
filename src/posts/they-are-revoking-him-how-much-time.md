@@ -53,7 +53,7 @@ Those are ceilings, not predictions. Most people do not get the ceiling. The jud
 
 **Tell him not to waive anything yet.** The rule lets him give up these hearings. He should not do that before he has read the petition and talked to a lawyer.
 
-If you want help putting the mitigation packet together, [request a free case review](/#contact).
+If you want help putting the mitigation packet together, [request a free case review](/start/).
 
 ## What the law actually says
 

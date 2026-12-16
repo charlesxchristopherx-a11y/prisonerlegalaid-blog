@@ -59,7 +59,7 @@ You can also make that request yourself as his authorized representative, "on re
 
 **Send it certified and keep a copy.** The 30 day clock runs from the warden's receipt, so a certified mail receipt is worth more than a memory of mailing it. Date every letter.
 
-If you want help with the release plan and the records, [send us a message](/#contact) or call Charles Christopher at 786-408-5073. We prepare the paperwork and connect families with independent civil rights attorneys.
+If you want help with the release plan and the records, [send us a message](/start/) or call Charles Christopher at 786-408-5073. We prepare the paperwork and connect families with independent civil rights attorneys.
 
 ## What the law actually requires
 
@@ -97,7 +97,7 @@ Neither decision touched the thing you actually have. His health.
 
 ## The next thing to do
 
-Write the request this week and start the release plan tonight. Nobody in there can build that for him. If you want a second set of eyes before it goes to the warden, [send us a message](/#contact) or call Charles Christopher at 786-408-5073.
+Write the request this week and start the release plan tonight. Nobody in there can build that for him. If you want a second set of eyes before it goes to the warden, [send us a message](/start/) or call Charles Christopher at 786-408-5073.
 
 If the care itself is the problem and not only the sentence, that is a different claim. Start with [what families can do about medical care in custody](https://prisonerlegalaid.com/medical-neglect/), then see [what to gather before you ask](/checklists/compassionate-release/) and [what the two 2026 Supreme Court decisions changed](/blog/rutherford-fernandez-compassionate-release/).
 

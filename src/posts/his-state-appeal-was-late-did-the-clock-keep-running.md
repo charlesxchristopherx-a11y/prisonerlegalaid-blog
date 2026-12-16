@@ -46,7 +46,7 @@ Get four things on one sheet. The date his conviction became final, which is usu
 
 Then read the state court's order closely, because one word decides this. If it says his filing was untimely or barred by the state time limit, assume the federal period kept running. If it instead rejected his claims on the merits, or as previously litigated, or as not properly raised, his filing may have been properly filed even though he lost, and the days it was pending may not count against him. The two orders look identical to a family and they are opposites in federal court.
 
-Third, do not let the federal period expire while anyone is still arguing about the state filing. That is what the protective petition below is for, and it is the single most useful thing in this article. If you want help sorting the dates, [request a free case review](/#contact).
+Third, do not let the federal period expire while anyone is still arguing about the state filing. That is what the protective petition below is for, and it is the single most useful thing in this article. If you want help sorting the dates, [request a free case review](/start/).
 
 ## What "properly filed" actually means
 

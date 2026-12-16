@@ -52,7 +52,7 @@ Start this week. The slowest pieces are the ones other people have to send you.
 
 **Statements from anyone else who was there.** A short signed page from one person who heard a promise, or who was never contacted by the defense before trial, is worth more than a long letter about how unfair it all felt.
 
-Send everything by certified mail and keep a copy of every single thing you send. If you want someone to look at what you have put together, [request a free case review](/#contact).
+Send everything by certified mail and keep a copy of every single thing you send. If you want someone to look at what you have put together, [request a free case review](/start/).
 
 ## What the law actually requires
 

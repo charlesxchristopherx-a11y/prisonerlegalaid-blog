@@ -39,7 +39,7 @@ Here's the distinction that actually matters: a [§ 2255 motion](/blog/what-is-a
 - Write down where he is housed right now and the name of the warden. That decides which court a 2241 goes to.
 - Ask him for his sentence computation sheet and, if credits are the issue, his First Step Act time credit printout. Ask whether he has filed a [BP-9](/blog/what-is-a-bp-9/) about it, and keep copies of everything.
 - Decide which question you are asking: is the conviction or sentence itself wrong, or is the Bureau of Prisons carrying it out wrong? The first points to a [2255 motion](/blog/what-is-a-2255-motion/); the second to a 2241.
-- [Request a free case review](/#contact) to confirm the right filing before anything goes to court.
+- [Request a free case review](/start/) to confirm the right filing before anything goes to court.
 
 ## What a 2241 petition can fix
 

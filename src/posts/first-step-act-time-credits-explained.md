@@ -41,7 +41,7 @@ Then do the arithmetic yourself. Count the thirty day periods of programming he 
 
 If the number is wrong, he starts with the informal resolution form and then files the formal written request to the Warden. That second filing has a 20 calendar day deadline, which is the trap in this whole process. A request built on specific program names and specific dates is treated very differently from one that says the credits are wrong.
 
-If you want someone to go through his sheet with you before he files, [request a free case review](/#contact).
+If you want someone to go through his sheet with you before he files, [request a free case review](/start/).
 
 ## What the law actually requires
 

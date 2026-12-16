@@ -37,7 +37,7 @@ There's a phrase that gets thrown around loosely in post-conviction cases: "actu
 - Write down exactly what the new evidence is, when and how your family learned about it, and who has it now. Keep originals safe and make copies.
 - Write down why it was not part of the trial. A court will ask that question.
 - Gather what you already have from the case: the judgment, the appeal decision, and any later rulings. If you do not have them, our flat rate record retrieval on the [pricing page](/pricing/) gets the court file.
-- [Request a free case review](/#contact) before anything is filed. This is a fact heavy area, and how the evidence is presented matters as much as the evidence itself.
+- [Request a free case review](/start/) before anything is filed. This is a fact heavy area, and how the evidence is presented matters as much as the evidence itself.
 
 ## New evidence opens a door. It does not win the case.
 

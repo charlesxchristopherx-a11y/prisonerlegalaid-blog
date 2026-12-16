@@ -44,7 +44,7 @@ List everything already filed on his behalf, with the date each one was filed an
 
 Then write down what he was never able to do, and why. Records he asked for and did not get. Law library access he was denied. Mail that vanished. Stretches when he was physically unable to work on his case. Put down dates, names and what he asked for. Send him a written request asking him to do the same from his side, keep a copy, and use certified mail if you are sending anything to the prison. This list is the raw material for two of the four start dates, and it is the part families almost never have.
 
-If you want someone to look at the dates with you, [request a free case review](/#contact).
+If you want someone to look at the dates with you, [request a free case review](/start/).
 
 ## Start with which court convicted him
 

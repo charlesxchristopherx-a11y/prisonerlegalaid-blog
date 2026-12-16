@@ -13,7 +13,7 @@ pageModified: 2026-09-01
       <h1>They told him it was over.<br>It may <em>not be over.</em></h1>
       <p class="lede">Writ Large prepares § 2255 motions, § 2241 habeas petitions, and compassionate release motions for federal prisoners and their families, properly researched, properly formatted, and built to be taken seriously by the court.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#contact">Start your case</a>
+        <a class="btn btn-primary" href="/start/">Start your case</a>
         <a class="btn btn-ghost" href="tel:+17864085073">Call 786-408-5073</a>
       </div>
       <figure class="hero-photo-band">
@@ -145,6 +145,12 @@ pageModified: 2026-09-01
       }
 
       container.innerHTML = html;
+      // 2026-12-15: the videos arrive after the page has already jumped to #contact and
+      // push the form far down, so the visitor was left looking at a video. Jump again.
+      if (location.hash === '#contact') {
+        var target = document.getElementById('contact');
+        if (target) requestAnimationFrame(function () { target.scrollIntoView(); });
+      }
     })
     .catch(function () { feedDown(); });
 

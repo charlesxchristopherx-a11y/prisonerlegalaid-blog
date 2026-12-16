@@ -80,7 +80,7 @@ After that the formal filings, and they run on short clocks.
 - **BP-10, then BP-11.** Under 28 C.F.R. § 542.15(a), an inmate not satisfied with the warden's answer "may submit an Appeal on the appropriate form (BP-10) to the appropriate Regional Director within 20 calendar days of the date the Warden signed the response," and then a BP-11 "to the General Counsel within 30 calendar days of the date the Regional Director signed the response."
 - **Silence counts as an answer.** 28 C.F.R. § 542.18 gives the warden 20 calendar days, the Regional Director 30 and the General Counsel 40, with one written extension. Then this: "If the inmate does not receive a response within the time allotted for reply, including extension, the inmate may consider the absence of a response to be a denial at that level."
 
-One more thing, and it shapes your role. He signs and submits them himself: "The inmate shall date and sign the Request and submit it to the institution staff member designated to receive such Requests." 28 C.F.R. § 542.14(c)(4). You cannot file this one for him, so the envelope you send is where you matter. If you want a second set of eyes on the file first, [request a free case review](/#contact).
+One more thing, and it shapes your role. He signs and submits them himself: "The inmate shall date and sign the Request and submit it to the institution staff member designated to receive such Requests." 28 C.F.R. § 542.14(c)(4). You cannot file this one for him, so the envelope you send is where you matter. If you want a second set of eyes on the file first, [request a free case review](/start/).
 
 ## Your half, and it usually decides it
 

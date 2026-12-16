@@ -78,7 +78,7 @@ Under Federal Rule of Criminal Procedure 32, the presentence report goes to him 
 
 So the addendum is the scoreboard. If his lawyer objected in writing to the uncharged conduct, it is in there in black and white. If the addendum says nothing about it, no written objection was made, and that one fact shapes every option he has left.
 
-If he has not been sentenced yet, stop reading and act on that 14 day window today. It is the cheapest and most powerful thing anyone in your family can do, and it closes fast. If he has already been sentenced and you think the number went past the statutory maximum or hit a minimum no jury ever found, [request a free case review](/#contact) and bring the four documents with you.
+If he has not been sentenced yet, stop reading and act on that 14 day window today. It is the cheapest and most powerful thing anyone in your family can do, and it closes fast. If he has already been sentenced and you think the number went past the statutory maximum or hit a minimum no jury ever found, [request a free case review](/start/) and bring the four documents with you.
 
 ## What the judge had to say out loud
 

@@ -44,7 +44,7 @@ You do not need to understand the law to do any of this, and nobody needs to gra
 3. Write down the people. Sit down and write out the name of every person who could have testified and did not, every piece of evidence he says nobody looked at, and the date he first told the lawyer about it. Put it in his words, with dates. This is the raw material of the motion and it is the part only your family can supply.
 4. Send him the dates. He is the one who has to sign and file. He needs the finality date in his hands.
 
-If you want someone to go through this with you, [send us a message](/#contact) or call Charles Christopher at 786-408-5073. We prepare the paperwork and connect families with independent civil rights attorneys.
+If you want someone to go through this with you, [send us a message](/start/) or call Charles Christopher at 786-408-5073. We prepare the paperwork and connect families with independent civil rights attorneys.
 
 ## What the second filing can actually reach
 
@@ -97,4 +97,4 @@ And he usually gets one motion. A [second or successive](/blog/second-or-success
 - Put every available transcript and order in one place before anyone starts drafting.
 - Do not let the year run while you wait for the file to arrive.
 
-The date is the thing. Find it this week, then call Charles Christopher at 786-408-5073 or [send us a message](/#contact), and bring what you have to [the section 2255 guides](/topics/2255-motions/).
+The date is the thing. Find it this week, then call Charles Christopher at 786-408-5073 or [send us a message](/start/), and bring what you have to [the section 2255 guides](/topics/2255-motions/).

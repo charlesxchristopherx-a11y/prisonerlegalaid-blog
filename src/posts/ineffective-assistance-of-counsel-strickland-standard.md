@@ -86,6 +86,6 @@ If he pleaded guilty because of what his lawyer told him, read [he pleaded guilt
 
 None of this has to be perfect. It gives whoever helps him something real to work from.
 
-If you want someone to go through his case with you, [send us a message](/#contact) or call the Prisoner Legal Aid Family Help Line at [786-408-5073](tel:+17864085073). We prepare the paperwork and can help you see whether the record supports both parts of the test before anything is filed.
+If you want someone to go through his case with you, [send us a message](/start/) or call the Prisoner Legal Aid Family Help Line at [786-408-5073](tel:+17864085073). We prepare the paperwork and can help you see whether the record supports both parts of the test before anything is filed.
 
 More on this subject: [all articles on 2255 motions](/topics/2255-motions/).

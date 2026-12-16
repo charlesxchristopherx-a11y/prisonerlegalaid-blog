@@ -51,7 +51,7 @@ Collect anything with a date on it. Work schedules. Pay records. Phone bills. Bu
 
 Finally, write a plain timeline of his case: arrest, indictment, plea or trial, sentencing, appeal, and the date the appeal was decided. Those dates set his deadline, and almost no family has them written down.
 
-If you want someone to go through what you have found, [request a free case review](/#contact).
+If you want someone to go through what you have found, [request a free case review](/start/).
 
 ## Why saying he is innocent is not enough on its own
 
@@ -107,6 +107,6 @@ The practical lesson runs backwards from there: if he has not filed yet, every c
 - Write a one page timeline of the case, in order, with dates.
 - If the one year mark is close or already passed, say so out loud to whoever helps him, immediately.
 
-If you want someone to look at what you have gathered and tell you honestly whether it adds up to a claim, [request a free case review](/#contact), or call the Prisoner Legal Aid Family Help Line at [786-408-5073](tel:+17864085073). We prepare the paperwork and connect families with independent civil rights attorneys.
+If you want someone to look at what you have gathered and tell you honestly whether it adds up to a claim, [request a free case review](/start/), or call the Prisoner Legal Aid Family Help Line at [786-408-5073](tel:+17864085073). We prepare the paperwork and connect families with independent civil rights attorneys.
 
 More on this subject: [all articles on 2255 motions](/topics/2255-motions/).

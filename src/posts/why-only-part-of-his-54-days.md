@@ -46,7 +46,7 @@ From the computation sheet, write down three figures and keep them where you can
 
 If you mail him anything you want a record of, send it certified mail and keep the receipt.
 
-If the numbers look wrong once you have them in front of you, you can [request a free case review](/#contact) and we will read them with you.
+If the numbers look wrong once you have them in front of you, you can [request a free case review](/start/) and we will read them with you.
 
 ## The 54 days is a rate for each year, so the last piece is smaller
 
