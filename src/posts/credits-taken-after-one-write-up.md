@@ -70,7 +70,7 @@ A DHO appeal does **not** start with the warden. 28 C.F.R. § 542.14(d)(2): "DHO
 
 Two more rules get these rejected unread. "For DHO and UDC appeals, each separate incident report number must be appealed on a separate form." § 542.14(c)(2). And the BP-10 is due "within 20 calendar days of the date the Warden signed the response," the later BP-11 to the General Counsel "within 30 calendar days of the date the Regional Director signed the response." 28 C.F.R. § 542.15(a). The clock runs from the **signature date on the paper**, not the day it reached his hands. So treat the date printed on his DHO report as day one and get the BP-10 in well inside twenty days. If he is already past it, he files anyway and explains the delay in writing; § 542.15(a) allows an extension "when the inmate demonstrates a valid reason for delay."
 
-If this ever has to reach a judge, the chain has to be finished first: "No action shall be brought with respect to prison conditions under section 1983 of this title, or any other Federal law, by a prisoner confined in any jail, prison, or other correctional facility until such administrative remedies as are available are exhausted." 42 U.S.C. § 1997e(a). The BP-10 is the first hinge on that door. [Whether a write-up is ever worth taking further](https://prisonerlegalaid.blog/blog/can-you-sue-over-a-wrongful-disciplinary-write-up/) is a separate question with a separate answer.
+If this ever has to reach a judge, the chain has to be finished first: "No action shall be brought with respect to prison conditions under section 1983 of this title, or any other Federal law, by a prisoner confined in any jail, prison, or other correctional facility until such administrative remedies as are available are exhausted." 42 U.S.C. § 1997e(a). The BP-10 is the first hinge on that door. [Whether a write-up is ever worth taking further](/blog/what-happens-at-a-disciplinary-hearing/) is a separate question with a separate answer.
 
 ## What to do today
 
@@ -83,7 +83,7 @@ If this ever has to reach a judge, the chain has to be finished first: "No actio
 
 - Have him get the BP-10 and send it to the **Regional Director**, not the institution. One incident report per form.
 - Keep his copy of everything, including every envelope with a date on it. He has no file cabinet and no calendar. You do.
-- If no response ever comes, that is [its own problem with its own fix](https://prisonerlegalaid.blog/blog/what-to-do-if-your-grievance-is-lost-or-ignored/), and it is not a reason to stop filing.
+- If no response ever comes, that is [its own problem with its own fix](https://prisonerlegalaid.com/blog/plra-exhaustion-grievances/), and it is not a reason to stop filing.
 
 Language he can copy onto the BP-10, in his own handwriting:
 

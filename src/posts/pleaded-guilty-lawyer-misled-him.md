@@ -54,7 +54,7 @@ If you want someone to read what you have gathered, [request a free case review]
 
 Two things, and both have to be there.
 
-The first is that the lawyer's work was not good enough. In Strickland v. Washington, 466 U.S. 668 (1984), the Supreme Court held that "the defendant must show that counsel's representation fell below an objective standard of reasonableness." Courts are deliberately slow to find this. They start from the assumption that what the lawyer did was a reasonable professional choice, and that is [what the Strickland standard asks of him](/blog/ineffective-assistance-of-counsel-strickland-standard/).
+The first is that the lawyer's work was not good enough. In Strickland v. Washington, 466 U.S. 668 (1984), the Supreme Court held that "the defendant must show that counsel's representation fell below an objective standard of reasonableness." Courts are deliberately slow to find this. They start from the assumption that what the lawyer did was a reasonable professional choice, and that is what the Strickland standard asks of him.
 
 The second is that the bad advice changed what he did. In Hill v. Lockhart, 474 U.S. 52 (1985), the Court applied Strickland to pleas and said what it means here: "the defendant must show that there is a reasonable probability that, but for counsel's errors, he would not have pleaded guilty and would have insisted on going to trial." A reasonable probability, Strickland explains, is "a probability sufficient to undermine confidence in the outcome." He does not have to prove he would have won at trial. He has to show he would have taken his chances.
 

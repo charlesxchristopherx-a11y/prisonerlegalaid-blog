@@ -72,7 +72,7 @@ He signs it and files it. Outside help can gather the records, type them and mai
 
 *Wilson* describes the road: "Federal regulations have afforded prisoners administrative review of the computation of their credits, see 28 CFR §§ 542.10-542.16 (1990) . . . and prisoners have been able to seek judicial review of these computations after exhausting their administrative remedies."
 
-That step is [a petition under 28 U.S.C. § 2241](https://prisonerlegalaid.blog/blog/what-is-a-2241-habeas-petition/), filed where he is held. It is the route for a fight about how the Bureau computed a sentence, not about the conviction. Order matters: [finishing the administrative chain](https://prisonerlegalaid.blog/blog/what-happens-after-you-exhaust-administrative-remedies/) is what makes the court step possible, and the [filing checklist](https://prisonerlegalaid.blog/checklists/2241-filing/) walks the sequence. Nobody can promise how a court rules.
+That step is [a petition under 28 U.S.C. § 2241](/topics/2241-habeas/), filed where he is held. It is the route for a fight about how the Bureau computed a sentence, not about the conviction. Order matters: [finishing the administrative chain](https://prisonerlegalaid.blog/blog/what-happens-after-you-exhaust-administrative-remedies/) is what makes the court step possible, and the [filing checklist](https://prisonerlegalaid.blog/checklists/2241-filing/) walks the sequence. Nobody can promise how a court rules.
 
 ## What to stop worrying about tonight
 

@@ -61,14 +61,15 @@ module.exports = [
 
 <h2>What it can raise</h2>
 <ul>
-<li><strong>His lawyer failed him</strong> in a way that changed the outcome. This is the most common ground. See <a href="/blog/ineffective-assistance-of-counsel-strickland-standard/">what has to be proved</a>.</li>
+<li><strong>His lawyer failed him</strong> in a way that changed the outcome. This is the most common ground. See <a href="/blog/pleaded-guilty-lawyer-misled-him/">what has to be proved</a>.</li>
 <li><strong>The sentence was illegal</strong>, for example above the maximum the law allows.</li>
 <li><strong>The conviction violated the Constitution</strong>, or the court had no authority to impose it.</li>
 </ul>
+<p>If his direct appeal was just denied, start with <a href="/blog/husband-lost-his-appeal-is-it-over/">my husband lost his appeal. Is it over?</a></p>
 <p>It is not a second appeal. Arguments the appeals court already decided generally cannot be raised again, and arguments that could have been raised on appeal but were not usually need a strong reason for the delay.</p>
 
 <h2>He usually gets one</h2>
-<p>He generally gets one § 2255 motion. A second one needs permission from the court of appeals first, and that permission is only available for strong new evidence of innocence or a new Supreme Court rule made to apply to older cases. That is why the first motion has to include every claim. More on <a href="/blog/second-or-successive-motions-one-shot/">second motions</a>.</p>
+<p>He generally gets one § 2255 motion. A second one needs permission from the court of appeals first, and that permission is only available for strong new evidence of innocence or a new Supreme Court rule made to apply to older cases. That is why the first motion has to include every claim.</p>
 
 <h2>If the motion is denied</h2>
 <p>He cannot appeal automatically. He first needs a <a href="/blog/the-certificate-of-appealability-explained/">certificate of appealability</a>, which is granted only when he makes a substantial showing that a constitutional right was denied.</p>
@@ -182,13 +183,13 @@ module.exports = [
 <p>Before a federal judge will hear a claim, he has to present it to the state courts, all the way up through the state's highest court that will hear it. A claim that was skipped in state court can be lost for good. This is called <a href="/blog/what-is-procedural-default/">procedural default</a>, and there are only narrow ways around it, including one for <a href="/blog/martinez-v-ryan-post-conviction-lawyer-mistakes-excuse-default/">mistakes by a post-conviction lawyer</a>.</p>
 
 <h2>The one-year deadline</h2>
-<p>He usually has one year from the day his state conviction became final on direct appeal. The clock pauses while a properly filed state post-conviction petition is pending. But any time that passed before that petition was filed stays used up, and families are often surprised that months spent looking for a lawyer counted against the year. More on <a href="/blog/the-one-year-clock-2254-habeas-deadline/">how the clock runs</a>.</p>
+<p>He usually has one year from the day his state conviction became final on direct appeal. The clock pauses while a properly filed state post-conviction petition is pending. But any time that passed before that petition was filed stays used up, and families are often surprised that months spent looking for a lawyer counted against the year. More on <a href="/blog/his-state-appeal-was-late-did-the-clock-keep-running/">how the clock runs</a>.</p>
 
 <h2>Why being right is not enough</h2>
 <p>If the state court decided the claim on its merits, a federal judge can step in only if that decision was contrary to, or an unreasonable application of, clearly established Supreme Court law, or rested on an unreasonable reading of the facts. A decision can be wrong without being unreasonable under that test. This is the hardest part of every § 2254 case. See <a href="/blog/aedpa-deference-2254d-why-state-court-being-wrong-isnt-enough/">why federal courts rarely overturn a state conviction</a>.</p>
 
 <h2>New evidence of innocence</h2>
-<p>Strong, reliable new evidence that he did not do it can sometimes get a court to hear claims that would otherwise be barred. The bar is high. Read <a href="/blog/actual-innocence-gateway-claims-schlup-v-delo/">how the innocence gateway works</a>.</p>
+<p>Strong, reliable new evidence that he did not do it can sometimes get a court to hear claims that would otherwise be barred. The bar is high. Read <a href="/blog/my-son-says-he-is-innocent/">how the innocence gateway works</a>.</p>
 
 <h2>What you can do this week</h2>
 <ol>
@@ -293,7 +294,7 @@ module.exports = [
 <p>Completing qualifying programs or productive activities generally earns 10 days of credit for every 30 days of participation, with 5 more days for people assessed at minimum or low risk who keep that status. The credits can move him to prerelease custody or supervised release sooner. See <a href="/blog/first-step-act-time-credits-explained/">how the credits work</a>.</p>
 
 <h2>Charges that block the credits</h2>
-<p>Some convictions are excluded no matter how many programs he finishes. The list is written into the statute, and some entries apply only when the court made specific findings, so check it against his judgment rather than what staff say. See <a href="/blog/first-step-act-time-credits-which-offenses-are-excluded/">which offenses are excluded</a> and <a href="/blog/gun-charge-still-not-earning-credits/">when a gun charge is the reason</a>.</p>
+<p>Some convictions are excluded no matter how many programs he finishes. The list is written into the statute, and some entries apply only when the court made specific findings, so check it against his judgment rather than what staff say. See <a href="/blog/gun-charge-still-not-earning-credits/">when a gun charge is the reason</a>.</p>
 
 <h2>When his date does not move</h2>
 <ul>

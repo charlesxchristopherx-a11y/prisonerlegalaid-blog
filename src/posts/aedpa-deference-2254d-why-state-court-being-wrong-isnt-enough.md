@@ -15,7 +15,7 @@ authorities:
   - cite: "28 U.S.C. § 2254(d)"
     url: "https://uscode.house.gov/us/usc/119-124/t28/s2254/"
 ---
-One of the hardest things to accept about [§ 2254](/blog/the-one-year-clock-2254-habeas-deadline/) habeas review is this: a federal court can privately believe the state court got your case wrong and still be legally required to deny your petition. That isn't a quirk of one unsympathetic judge, it's the deference standard Congress wrote directly into the statute.
+One of the hardest things to accept about [§ 2254](/blog/his-state-appeal-was-late-did-the-clock-keep-running/) habeas review is this: a federal court can privately believe the state court got your case wrong and still be legally required to deny your petition. That isn't a quirk of one unsympathetic judge, it's the deference standard Congress wrote directly into the statute.
 
 ## The exact standard, in the statute's own words
 
@@ -51,4 +51,4 @@ More on this subject: [all articles on this topic](/topics/2254-habeas/).
 **Keep reading**
 
 - [What Is Procedural Default, and Can It Still Be Excused?](/blog/what-is-procedural-default/)
-- [Can New Evidence of Innocence Reopen a Barred Habeas Claim?](/blog/actual-innocence-gateway-claims-schlup-v-delo/)
+- [Can New Evidence of Innocence Reopen a Barred Habeas Claim?](/blog/my-son-says-he-is-innocent/)

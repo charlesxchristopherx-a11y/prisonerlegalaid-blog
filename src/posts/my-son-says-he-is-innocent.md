@@ -37,7 +37,7 @@ He tells you every call that he did not do it. You believe him. Here is the part
 
 So the next month is about facts, not legal theories. Names, dates, paper. That work is yours to start today, and it is the part that decides whether anyone can help him later.
 
-One thing to settle first. If he was sentenced in a federal court, the motion goes back to that same court under 28 U.S.C. § 2255. If he was convicted in a state court, the route runs through the state courts first and only then into federal court. Our [guide to what a 2255 motion is](/blog/what-is-a-2255-motion/) covers the federal side, and the [2254 habeas articles](/topics/2254-habeas/) cover the state side.
+One thing to settle first. If he was sentenced in a federal court, the motion goes back to that same court under 28 U.S.C. § 2255. If he was convicted in a state court, the route runs through the state courts first and only then into federal court. Our [guide to what a 2255 motion is](/topics/2255-motions/) covers the federal side, and the [2254 habeas articles](/topics/2254-habeas/) cover the state side.
 
 ## What to gather this week
 
@@ -63,7 +63,7 @@ So the new evidence has to do a job. It has to point at something the Constituti
 
 The first is evidence the government had and did not hand over. In Brady v. Maryland, 373 U.S. 83 (1963), the Court held that "the suppression by the prosecution of evidence favorable to an accused upon request violates due process where the evidence is material either to guilt or to punishment, irrespective of the good faith or bad faith of the prosecution." Whether the prosecutor meant any harm does not matter. What matters is whether the hidden thing could have changed the result.
 
-The second is the lawyer. A lawyer who never interviewed the witness your son named, never tested the government's story, or never told him what he was giving up, can be the constitutional error the new evidence points to. We wrote that out separately in [what to do when his lawyer failed him](/blog/ineffective-assistance-of-counsel-strickland-standard/).
+The second is the lawyer. A lawyer who never interviewed the witness your son named, never tested the government's story, or never told him what he was giving up, can be the constitutional error the new evidence points to. We wrote that out separately in [what to do when his lawyer failed him](/blog/pleaded-guilty-lawyer-misled-him/).
 
 ## How strong the new evidence has to be
 
@@ -71,7 +71,7 @@ Strong. The Supreme Court set the bar in Schlup v. Delo, 513 U.S. 298 (1995). A 
 
 Notice what that sentence is really asking. Not whether there is now some doubt. Whether a fair juror, told to apply proof beyond a reasonable doubt, would still have voted guilty after hearing the new proof. That is why one more person saying he seemed like a good kid does nothing, and why one lab result or one signed statement from the actual witness can do everything.
 
-The Court has been blunt about the odds. In McQuiggin v. Perkins, 569 U.S. 383 (2013), it wrote that "tenable actual-innocence gateway pleas are rare." We put that in front of you because a family that knows the standard builds a better file than a family that is told it will be fine. Our deeper piece on [the innocence gateway](/blog/actual-innocence-gateway-claims-schlup-v-delo/) walks through how courts weigh the proof.
+The Court has been blunt about the odds. In McQuiggin v. Perkins, 569 U.S. 383 (2013), it wrote that "tenable actual-innocence gateway pleas are rare." We put that in front of you because a family that knows the standard builds a better file than a family that is told it will be fine. Our deeper piece on the innocence gateway walks through how courts weigh the proof.
 
 ## The clock, and the one door through it
 
@@ -92,7 +92,7 @@ The other door is narrow and it is not about innocence. Equitable tolling requir
 
 This changes everything, so check it before you spend another dollar. Under 28 U.S.C. § 2255(h), a second or successive motion must be certified by a panel of the court of appeals, and for new evidence the panel has to find evidence that, viewed in light of the evidence as a whole, would be sufficient to establish by clear and convincing evidence that no reasonable factfinder would have found him guilty. That is a harder test than the one above, and the court of appeals says yes rarely.
 
-The practical lesson runs backwards from there: if he has not filed yet, every claim he has belongs in that one motion. Read [why the first motion is usually the only one](/blog/second-or-successive-motions-one-shot/) before anything goes in the mail.
+The practical lesson runs backwards from there: if he has not filed yet, every claim he has belongs in that one motion. Read [why the first motion is usually the only one](/topics/2255-motions/) before anything goes in the mail.
 
 **What it costs:** the case review is free. Document preparation is quoted after it, once we see the record, and our [pricing page](/pricing/) shows the ranges recent work has run and the flat $149 record retrieval.
 

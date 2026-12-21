@@ -68,6 +68,20 @@ export default {
       "/blog/how-to-document-a-use-of-force-incident-so-it-actually-holds-up/": "https://prisonerlegalaid.com/blog/my-son-was-beaten-by-guards-first-48-hours/",
       "/blog/how-to-request-medical-records-from-inside/": "https://prisonerlegalaid.com/blog/how-to-get-medical-records-from-a-jail-or-prison/",
       "/blog/reporting-abuse-know-your-rights-under-prea/": "https://prisonerlegalaid.com/blog/sexual-assault-in-custody-what-family-can-do/",
+      // 2026-12-21 (Chris GO 5, map claude/BLOG-UNINDEXED-MAP-2026-12-21.md): 12 explainers Google would not index,
+      // folded into pages it does index. Sources kept in archive/retired-posts-2026-12-21/.
+      "/blog/what-is-a-2255-motion/": "/topics/2255-motions/",
+      "/blog/second-or-successive-motions-one-shot/": "/topics/2255-motions/",
+      "/blog/filing-a-2255-motion-costs-self-representation-and-challenges/": "/topics/2255-motions/",
+      "/blog/what-is-a-2241-habeas-petition/": "/topics/2241-habeas/",
+      "/blog/the-one-year-clock-2254-habeas-deadline/": "/blog/his-state-appeal-was-late-did-the-clock-keep-running/",
+      "/blog/actual-innocence-gateway-claims-schlup-v-delo/": "/blog/my-son-says-he-is-innocent/",
+      "/blog/first-step-act-time-credits-which-offenses-are-excluded/": "/blog/gun-charge-still-not-earning-credits/",
+      "/blog/ineffective-assistance-of-counsel-strickland-standard/": "/blog/pleaded-guilty-lawyer-misled-him/",
+      "/blog/can-you-sue-over-a-wrongful-disciplinary-write-up/": "/blog/what-happens-at-a-disciplinary-hearing/",
+      "/blog/5-grievance-mistakes-that-get-cases-thrown-out/": "https://prisonerlegalaid.com/blog/how-to-file-a-jail-or-prison-grievance/",
+      "/blog/how-to-properly-describe-an-injury-in-a-grievance/": "https://prisonerlegalaid.com/blog/how-to-file-a-jail-or-prison-grievance/",
+      "/blog/what-to-do-if-your-grievance-is-lost-or-ignored/": "https://prisonerlegalaid.com/blog/plra-exhaustion-grievances/",
     };
     {
       const p = url.pathname.endsWith("/") ? url.pathname : url.pathname + "/";
@@ -96,7 +110,7 @@ export default {
       // Added 2026-10-22: two more WordPress-era paths still drawing Google
       // visits (GA4, Apr to Oct 2026) and answering 404.
       "/key-types-of-legal-documents-for-prisoners/": "/forms/",
-      "/indigent-representation-us-courts/": "/blog/filing-a-2255-motion-costs-self-representation-and-challenges/"
+      "/indigent-representation-us-courts/": "/topics/2255-motions/"
     };
     {
       const p = url.pathname.endsWith("/") ? url.pathname : url.pathname + "/";

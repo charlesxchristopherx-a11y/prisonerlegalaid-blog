@@ -39,7 +39,7 @@ The second case addressed a different kind of motion: prisoners arguing that the
 
 The Court held that's not what compassionate release is for. A claim that a conviction or sentence is unlawful has to proceed under 28 U.S.C. § 2255 (or another legally authorized avenue), not as a compassionate release motion. Compassionate release addresses circumstances that arose after sentencing, it isn't a side door around the procedural rules, deadlines, and gatekeeping requirements that govern challenges to the conviction itself.
 
-**What this means:** if what you actually have is a claim that your conviction or sentence was unlawful, compassionate release is the wrong vehicle. That claim needs to go in a [§ 2255 motion](/blog/what-is-a-2255-motion/), filed within its own procedural rules and deadlines.
+**What this means:** if what you actually have is a claim that your conviction or sentence was unlawful, compassionate release is the wrong vehicle. That claim needs to go in a [§ 2255 motion](/topics/2255-motions/), filed within its own procedural rules and deadlines.
 
 ## What still works after these decisions
 

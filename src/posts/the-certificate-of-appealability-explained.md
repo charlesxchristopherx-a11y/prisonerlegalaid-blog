@@ -22,7 +22,7 @@ authorities:
   - cite: "Buck v. Davis, 580 U.S. 100 (2017)"
     url: "https://www.courtlistener.com/opinion/4374577/buck-v-davis/"
 ---
-Losing a [§ 2255 motion](/blog/what-is-a-2255-motion/) or a habeas petition feels like the end of the road, but it isn't, at least not procedurally, there's an appeal available. What surprises a lot of people is that you don't get there automatically. Before a federal court of appeals can even look at whether the district court got it wrong, the prisoner has to clear a separate threshold: a certificate of appealability, universally shortened to COA. Without one, the court of appeals doesn't have jurisdiction to decide the merits at all, the case simply doesn't get that far.
+Losing a [§ 2255 motion](/topics/2255-motions/) or a habeas petition feels like the end of the road, but it isn't, at least not procedurally, there's an appeal available. What surprises a lot of people is that you don't get there automatically. Before a federal court of appeals can even look at whether the district court got it wrong, the prisoner has to clear a separate threshold: a certificate of appealability, universally shortened to COA. Without one, the court of appeals doesn't have jurisdiction to decide the merits at all, the case simply doesn't get that far.
 
 ## What the statute requires
 
@@ -65,5 +65,5 @@ More on this subject: [all articles on this topic](/topics/2255-motions/).
 
 **Keep reading**
 
-- [How Do You Prove Your Lawyer Was Ineffective?](/blog/ineffective-assistance-of-counsel-strickland-standard/)
-- [Can You File a Second § 2255 Motion After the First Is Denied?](/blog/second-or-successive-motions-one-shot/)
+- [How Do You Prove Your Lawyer Was Ineffective?](/blog/pleaded-guilty-lawyer-misled-him/)
+- [Can You File a Second § 2255 Motion After the First Is Denied?](/topics/2255-motions/)

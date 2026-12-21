@@ -43,8 +43,8 @@ The Court's reasoning was practical, not constitutional: if the *only* place sta
 
 *Martinez* is deliberately narrow, and the Court was explicit about its limits:
 
-- It applies **only to the first, initial-review collateral proceeding**, not to an appeal from that proceeding, and not to a [second or successive](/blog/second-or-successive-motions-one-shot/) collateral proceeding.
-- It applies **only to claims of [ineffective assistance](/blog/ineffective-assistance-of-counsel-strickland-standard/) at trial**, not to other defaulted constitutional claims.
+- It applies **only to the first, initial-review collateral proceeding**, not to an appeal from that proceeding, and not to a [second or successive](/topics/2255-motions/) collateral proceeding.
+- It applies **only to claims of [ineffective assistance](/blog/pleaded-guilty-lawyer-misled-him/) at trial**, not to other defaulted constitutional claims.
 - It applies **only in states that structurally require** trial-IAC claims to be raised in a collateral proceeding rather than on direct appeal. If your state lets you raise ineffective-assistance-of-trial-counsel claims on direct appeal, *Martinez* generally doesn't apply, because the structural gap it was designed to fix isn't present.
 - It does not, by itself, entitle you to habeas relief. Establishing "cause and prejudice" under *Martinez* only opens the door for a federal court to consider the merits of the underlying claim, it doesn't decide the claim in your favor.
 

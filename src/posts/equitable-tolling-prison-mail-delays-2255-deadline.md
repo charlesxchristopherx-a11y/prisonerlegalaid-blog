@@ -20,11 +20,11 @@ authorities:
   - cite: "Houston v. Lack, 487 U.S. 266 (1988)"
     url: "https://www.courtlistener.com/opinion/112126/houston-v-lack/"
 ---
-Missing the [one-year deadline](/blog/the-one-year-clock-2254-habeas-deadline/) under 28 U.S.C. § 2255(f) usually ends a case before a court ever looks at the merits. But "usually" isn't "always." Two doctrines, equitable tolling and the prisoner mailbox rule, exist specifically because Congress and the courts recognized that people in custody don't control their own mail the way someone on the outside does.
+Missing the [one-year deadline](/blog/his-state-appeal-was-late-did-the-clock-keep-running/) under 28 U.S.C. § 2255(f) usually ends a case before a court ever looks at the merits. But "usually" isn't "always." Two doctrines, equitable tolling and the prisoner mailbox rule, exist specifically because Congress and the courts recognized that people in custody don't control their own mail the way someone on the outside does.
 
 ## The deadline itself, precisely
 
-Section 2255(f) sets a one-year limitation period on "a motion under this section"meaning a [§ 2255 motion](/blog/what-is-a-2255-motion/) to vacate, set aside, or correct a federal sentence. That one-year clock runs from the latest of four trigger dates, most commonly the date the judgment of conviction became final. This deadline applies specifically to § 2255 motions. It does not govern [§ 2241 petition](/blog/what-is-a-2241-habeas-petition/)s, which have no equivalent statutory deadline, and it does not govern compassionate-release motions under 18 U.S.C. § 3582(c)(1)(A), which are gated by administrative exhaustion rather than a filing clock. Confusing the three is one of the more common, and costly, mistakes people make when they're researching their own case.
+Section 2255(f) sets a one-year limitation period on "a motion under this section"meaning a [§ 2255 motion](/topics/2255-motions/) to vacate, set aside, or correct a federal sentence. That one-year clock runs from the latest of four trigger dates, most commonly the date the judgment of conviction became final. This deadline applies specifically to § 2255 motions. It does not govern [§ 2241 petition](/topics/2241-habeas/)s, which have no equivalent statutory deadline, and it does not govern compassionate-release motions under 18 U.S.C. § 3582(c)(1)(A), which are gated by administrative exhaustion rather than a filing clock. Confusing the three is one of the more common, and costly, mistakes people make when they're researching their own case.
 
 ## The two-part test for equitable tolling
 

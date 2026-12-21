@@ -5,7 +5,7 @@ date: 2026-07-30
 category: "Know Your Rights"
 track: "inside-rights"
 ---
-Getting a disciplinary [write-up](/blog/can-you-sue-over-a-wrongful-disciplinary-write-up/) can feel like the ground just shifted under you, good time on the line, a transfer possibly coming, maybe segregation. It's natural to assume you're walking into something resembling a criminal trial, with all the protections that implies. You're not. A prison disciplinary hearing is a much thinner process than a courtroom, but it isn't nothing either, and understanding exactly what protections you do have is the difference between sitting there passively and actually using the hearing to your advantage.
+Getting a disciplinary write-up can feel like the ground just shifted under you, good time on the line, a transfer possibly coming, maybe segregation. It's natural to assume you're walking into something resembling a criminal trial, with all the protections that implies. You're not. A prison disciplinary hearing is a much thinner process than a courtroom, but it isn't nothing either, and understanding exactly what protections you do have is the difference between sitting there passively and actually using the hearing to your advantage.
 
 The baseline for what due process looks like inside a disciplinary hearing comes from the Supreme Court's 1974 decision in Wolff v. McDonnell. The Court was blunt about the fact that prisoners don't get the full menu of rights a criminal defendant gets, no jury, generally no right to an attorney, no formal rules of evidence. But it also held that once a prisoner faces a real loss like the loss of good-time credit, some minimum due process is required, and it laid out what that floor looks like. It's not the same as a trial, but it's not nothing, and it's enforceable.
 
@@ -31,4 +31,4 @@ If you're putting together an appeal of a disciplinary finding, our <a href="/#s
 **Keep reading**
 
 - [Can You Be Held in Solitary Indefinitely?](/blog/can-you-be-held-in-solitary-indefinitely/)
-- [5 Grievance Mistakes That Get Cases Thrown Out](/blog/5-grievance-mistakes-that-get-cases-thrown-out/)
+- [5 Grievance Mistakes That Get Cases Thrown Out](https://prisonerlegalaid.com/blog/how-to-file-a-jail-or-prison-grievance/)

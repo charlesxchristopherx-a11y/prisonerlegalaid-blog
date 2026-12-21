@@ -71,14 +71,7 @@ layout: null
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-{%- for c in checklists %}
-  <url>
-    <loc>{{ site }}/checklists/{{ c.slug }}/</loc>
-    <lastmod>{{ c.modified }}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-{%- endfor %}
+{#- Single checklists are noindex since 2026-12-21 (Chris GO 5), so they are not listed here. -#}
   <url>
     <loc>{{ site }}/topics/</loc>
     <lastmod>2026-09-04</lastmod>

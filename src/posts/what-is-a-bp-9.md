@@ -39,7 +39,7 @@ Already past 20 days? He files it anyway and explains why in writing. The regula
 
 He must put "a single complaint or a reasonable number of closely related issues on the form." Pile unrelated problems onto one BP-9 and "the submission shall be rejected and returned without response." § 542.14(c)(2).
 
-Three separate problems means three separate forms, three case numbers, three clocks. It feels like busywork. It is the difference between an answer and an envelope back with nothing in it. It is also one of [the mistakes that get these thrown out](https://prisonerlegalaid.blog/blog/5-grievance-mistakes-that-get-cases-thrown-out/) months later, when it is too late to redo.
+Three separate problems means three separate forms, three case numbers, three clocks. It feels like busywork. It is the difference between an answer and an envelope back with nothing in it. It is also one of [the mistakes that get these thrown out](https://prisonerlegalaid.com/blog/how-to-file-a-jail-or-prison-grievance/) months later, when it is too late to redo.
 
 Have him date and sign it, and keep his own copy of everything, including exhibits. He will need copies at every level above this one. § 542.14(c)(3) and (4).
 
@@ -57,7 +57,7 @@ Staff have their own clocks: the Warden responds within 20 calendar days, the Re
 
 Here is the sentence to write on the inside of his locker door: "If the inmate does not receive a response within the time allotted for reply, including extension, the inmate may consider the absence of a response to be a denial at that level." § 542.18.
 
-Silence is not the end of the road. It is permission to go up. Families read no answer as the system refusing to deal with them and stop filing, and that is the single most expensive mistake in this whole process. If his time ran out with nothing, he moves to the next form and says so on it. What to do when his paperwork goes missing entirely is [its own problem with its own fix](https://prisonerlegalaid.blog/blog/what-to-do-if-your-grievance-is-lost-or-ignored/).
+Silence is not the end of the road. It is permission to go up. Families read no answer as the system refusing to deal with them and stop filing, and that is the single most expensive mistake in this whole process. If his time ran out with nothing, he moves to the next form and says so on it. What to do when his paperwork goes missing entirely is [its own problem with its own fix](https://prisonerlegalaid.com/blog/plra-exhaustion-grievances/).
 
 One more clock worth knowing tonight: if the Request "is determined to be of an emergency nature which threatens the inmate's immediate health or welfare, the Warden shall respond not later than the third calendar day after filing." § 542.18. If he is in real trouble right now, that phrase belongs at the top of his form.
 
@@ -82,7 +82,7 @@ What happens [once he has finished all three levels](https://prisonerlegalaid.bl
 
 ## What to do this week
 
-- If what happened to him involves an injury, the wording matters. [Describing an injury so it actually lands](https://prisonerlegalaid.blog/blog/how-to-properly-describe-an-injury-in-a-grievance/) is a skill, and vague language is what gets answered with "no action warranted."
+- If what happened to him involves an injury, the wording matters. [Describing an injury so it actually lands](https://prisonerlegalaid.com/blog/how-to-file-a-jail-or-prison-grievance/) is a skill, and vague language is what gets answered with "no action warranted."
 - Put a calendar on your own wall with his four deadlines on it. He has no calendar, no reminders, and no way to check. You do.
 - When a response comes, photograph or copy the **signature date**, because the next clock runs from that date.
 

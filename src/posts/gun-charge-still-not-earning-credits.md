@@ -22,7 +22,7 @@ Then Congress listed 68 crimes that shut the earning off. Its words matter more 
 
 18 U.S.C. § 3632(d)(4)(D). A conviction under 18 U.S.C. § 924(c), using or carrying a firearm "during and in relation to any crime of violence or drug trafficking crime," or possessing one "in furtherance of any such crime"is item (xxii). The Bureau's rule repeats it: "If the inmate is serving a term of imprisonment for an offense specified in 18 U.S.C. 3632(d)(4)(D), the inmate is not eligible to earn FSA Time Credits." 28 C.F.R. § 523.41(d)(2).
 
-**So the test is the count he was convicted of.** A firearm that appears only in the presentence report, the gun found in the house, the two-level bump his lawyer argued about, is not a conviction under a listed provision. If his judgment shows no count under one of the 68, this bar is not what is holding him and the reason is elsewhere. Read the counts off the judgment, one by one, against [the excluded list](https://prisonerlegalaid.blog/blog/first-step-act-time-credits-which-offenses-are-excluded/).
+**So the test is the count he was convicted of.** A firearm that appears only in the presentence report, the gun found in the house, the two-level bump his lawyer argued about, is not a conviction under a listed provision. If his judgment shows no count under one of the 68, this bar is not what is holding him and the reason is elsewhere. Read the counts off the judgment, one by one, against the excluded list.
 
 One caution, so nobody is blindsided. A few of the listed drug items do turn on what the sentencing judge found. The heroin item at § 3632(d)(4)(D)(lxv) and the methamphetamine item at (lxvii) each apply only "if the sentencing court finds that the offender was an organizer, leader, manager, or supervisor of others in the offense, as determined under the guidelines promulgated by the United States Sentencing Commission." If a role finding like that is in his case, it counts.
 
@@ -62,7 +62,7 @@ Language he can put on the BP-9 in his own handwriting:
 
 > The Bureau has designated me ineligible to earn FSA Time Credits under 18 U.S.C. § 3632(d)(4)(D). My judgment shows convictions on counts \_\_\_\_ under \_\_\_\_\_\_\_\_\_\_. I request a written statement identifying which count and which provision of § 3632(d)(4)(D) the designation rests on, and correction of my FSA Time Credit record if no count of conviction appears on that list.
 
-Every prisoner in the reported cases went through that chain first and only then into court. When the administrative side is finished and the answer is still wrong, [a petition under 28 U.S.C. § 2241](https://prisonerlegalaid.blog/blog/what-is-a-2241-habeas-petition/) is the road those cases took, the writ reaches a prisoner who "is in custody in violation of the Constitution or laws or treaties of the United States." § 2241(c)(3). Nobody can promise where it ends.
+Every prisoner in the reported cases went through that chain first and only then into court. When the administrative side is finished and the answer is still wrong, [a petition under 28 U.S.C. § 2241](/topics/2241-habeas/) is the road those cases took, the writ reaches a prisoner who "is in custody in violation of the Constitution or laws or treaties of the United States." § 2241(c)(3). Nobody can promise where it ends.
 
 ## What to stop worrying about
 

@@ -10,6 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/style.css">
 <link rel="canonical" href="https://prisonerlegalaid.blog{{ page.url }}">
+{#- 2026-12-21 (Chris GO 5): single filing checklists stay live for families but out of Google's index; Google had rejected all six as near-duplicate templates. The /checklists/ index stays indexed. -#}
+{% if page.url and page.url.indexOf("/checklists/") == 0 and page.url != "/checklists/" %}<meta name="robots" content="noindex, follow">{% endif %}
 <link rel="alternate" type="application/rss+xml" title="Writ Large" href="/sitemap.rss">
 <link rel="icon" href="/img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="/img/icon-48.png">

@@ -88,7 +88,7 @@ Two more sentences from Congress, both useful to you.
 
 The judge also had to explain himself on the record. 18 U.S.C. 3553(c): "The court, at the time of sentencing, shall state in open court the reasons for its imposition of the particular sentence". If the sentence fell outside the range, the judge had to give "the specific reason for the imposition of a sentence different from that described, which reasons must also be stated with specificity in a statement of reasons form".
 
-Hold the transcript next to the statement of reasons. A long sentence driven by conduct no jury ever weighed, explained in a line or two, is worth a lawyer's second look. If his trial lawyer never objected and never raised it on appeal, read [when a lawyer's mistakes can be challenged](/blog/ineffective-assistance-of-counsel-strickland-standard/).
+Hold the transcript next to the statement of reasons. A long sentence driven by conduct no jury ever weighed, explained in a line or two, is worth a lawyer's second look. If his trial lawyer never objected and never raised it on appeal, read [when a lawyer's mistakes can be challenged](/blog/pleaded-guilty-lawyer-misled-him/).
 
 ## Deadlines and the trap
 
