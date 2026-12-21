@@ -1,0 +1,82 @@
+name: Monthly repository backup
+
+# Saves a full mirror of this repository as a release on the 1st of each
+# month at 3 AM New York time, and deletes backup releases older than 12 months.
+on:
+  schedule:
+    - cron: "0 3 1 * *"
+      timezone: "America/New_York"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Build mirror archive
+        id: build
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          run_date=$(TZ=America/New_York date +%F)
+          name="${GITHUB_REPOSITORY#*/}"
+          echo "run_date=$run_date" >> "$GITHUB_OUTPUT"
+          mkdir -p output work
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          git -c http.extraHeader="AUTHORIZATION: basic $auth" clone --mirror \
+            "https://github.com/$GITHUB_REPOSITORY.git" "work/$name.git"
+          git -C "work/$name.git" fsck --no-progress
+          archive="output/$name-backup-$run_date.tar.gz"
+          tar -czf "$archive" -C work "$name.git"
+          {
+            echo "repository | $GITHUB_REPOSITORY"
+            echo "run date | $run_date"
+            echo "archive | $(basename "$archive")"
+            echo "size bytes | $(stat -c %s "$archive")"
+            echo "SHA-256 | $(sha256sum "$archive" | awk '{print $1}')"
+            echo "restore | tar -xzf the archive, then git clone $name.git"
+          } > "output/$name-backup-$run_date-manifest.txt"
+          cat output/*manifest.txt
+
+      - name: Save as a backup release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_DATE: ${{ steps.build.outputs.run_date }}
+        run: |
+          set -euo pipefail
+          tag="mirror-backup-$RUN_DATE"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$tag" output/* --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$tag" output/* --repo "$GITHUB_REPOSITORY" \
+              --target "$GITHUB_SHA" --title "Repository backup $RUN_DATE" \
+              --notes "Full mirror of this repository taken $RUN_DATE. The manifest lists its size and SHA-256." \
+              --latest=false
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" --jq '.assets[] | "\(.name) \(.size)"'
+
+      - name: Delete backup releases older than 12 months
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cutoff=$(TZ=America/New_York date -d '12 months ago' +%F)
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].tag_name' |
+          while read -r tag; do
+            case "$tag" in
+              mirror-backup-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]) ;;
+              *) continue ;;
+            esac
+            day="${tag#mirror-backup-}"
+            if [[ "$day" < "$cutoff" ]]; then
+              echo "Deleting $tag"
+              gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes
+            fi
+          done
