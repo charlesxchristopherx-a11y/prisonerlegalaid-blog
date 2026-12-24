@@ -76,7 +76,7 @@ If he was sentenced long ago, the route is a motion under 28 U.S.C. § 2255 in t
 
 Read the third one closely, because it is where hope is most often lost. A new Supreme Court decision does not restart anybody's year by itself. The right has to have been both newly recognized and made retroactively applicable to cases on collateral review. Welch did that for Johnson. Whether Erlinger reaches a sentence that was already final is a different question, and courts are working through it now, so ask about it rather than counting on it.
 
-One more trap. If he has already filed a § 2255 motion once, a second one faces [a much harder gate before it can even be considered](/blog/second-or-successive-motions-one-shot/), and that is a reason to get the records in order before anything is filed, not after.
+One more trap. If he has already filed a § 2255 motion once, a second one faces [a much harder gate before it can even be considered](/topics/2255-motions/), and that is a reason to get the records in order before anything is filed, not after.
 
 ## Your checklist
 
@@ -89,4 +89,4 @@ One more trap. If he has already filed a § 2255 motion once, a second one faces
 - Note the date his judgment became final, and keep it where you can find it.
 - Send everything certified mail and keep a copy.
 
-Bring the notice and the old case records together, then have someone read them against the statute. If you are not sure what you are holding, call the Prisoner Legal Aid Family Help Line at [786-408-5073](tel:+17864085073). We prepare the paperwork and connect families with independent civil rights attorneys, and the work we prepare is subject to oversight by a licensed attorney. If you want to understand the filing itself first, start with [what a Section 2255 motion is](/blog/what-is-a-2255-motion/) and the rest of the [Section 2255 motions](/topics/2255-motions/) guides.
+Bring the notice and the old case records together, then have someone read them against the statute. If you are not sure what you are holding, call the Prisoner Legal Aid Family Help Line at [786-408-5073](tel:+17864085073). We prepare the paperwork and connect families with independent civil rights attorneys, and the work we prepare is subject to oversight by a licensed attorney. If you want to understand the filing itself first, start with [what a Section 2255 motion is](/topics/2255-motions/) and the rest of the [Section 2255 motions](/topics/2255-motions/) guides.

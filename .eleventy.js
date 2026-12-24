@@ -166,5 +166,28 @@ module.exports = function (eleventyConfig) {
         (m, t, s) => `https://uscode.house.gov/us/usc/${USC_EDITION}/t${t}/s${s}/`);
   });
 
+  // Retired articles (added 2026-12-24). When an article is folded into another page,
+  // worker/index.js CONSOLIDATED_REDIRECTS 301s the old address. Articles already staged in
+  // the Drive queue can still link the old address; readers are redirected, but the link
+  // check (correctly) fails, which also blocks the daily rebuild. That happened 2026-12-23
+  // and 12-24. Point such links straight at the new page at build time. The worker's map is
+  // the only list, so a future consolidation is covered with no change here.
+  const retired = (() => {
+    const src = require("fs").readFileSync(require("path").join(__dirname, "worker", "index.js"), "utf8");
+    const block = (src.match(/const CONSOLIDATED_REDIRECTS = \{([\s\S]*?)\n\s*\};/) || [])[1] || "";
+    const map = new Map([...block.matchAll(/^\s*"(\/[^"]+\/)":\s*"([^"]+)"/gm)].map((m) => [m[1], m[2]]));
+    if (!map.size) console.warn("LINK REWRITE: no entries read from CONSOLIDATED_REDIRECTS in worker/index.js");
+    return map;
+  })();
+  eleventyConfig.addTransform("retired-links", function (content) {
+    if (!this.page || !String(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/href="(?:https:\/\/prisonerlegalaid\.blog)?(\/blog\/[a-z0-9-]+)\/?(?:[?#][^"]*)?"/g, (m, p) => {
+      const to = retired.get(p + "/");
+      if (!to) return m;
+      console.warn(`LINK REWRITE: ${p}/ -> ${to} in ${this.page.inputPath}`);
+      return `href="${to}"`;
+    });
+  });
+
   return { dir: { input: "src", includes: "_includes", output: "_site" } };
 };

@@ -1,6 +1,6 @@
 # PROJECT_STATE — prisonerlegalaid-blog
 
-_Updated: 2026-12-15 by the joined Claude session, Client Intake Line on .blog_
+_Updated: 2026-12-24 by Claude, link check fix_
 
 ## Status
 CLAIM-008 homepage case-review heading rename is live on main in merge commit `7250fafc4701e1f48dff48c6d9b3845e11b61701`. Local build and exact output checks passed 2026-09-09. The requested cross-repository `claude/00-IN-FLIGHT.md` ledger is not present locally or in the related repository's `origin/main` history.
@@ -23,6 +23,7 @@ branch cut from the Dec 4 commit went live and took the Dec 7 and Dec 8 articles
 Record: claude/00-RECORD-2026-12-10-side-branch-took-blog-live.md in the Project.
 
 ## Recently completed (last 7 days)
+- LINK CHECK FAILURES FIXED - 2026-12-24, Claude session, on Chris's forwarded failure email. they-called-him-a-career-criminal (staged before the 12-21 cleanup) linked two retired articles; the 301s worked for readers but the link check failed on 12-23 and 12-24 and blocked the 12-23 daily rebuild. Links repointed to /topics/2255-motions/. Permanent: the `retired-links` transform in .eleventy.js reads CONSOLIDATED_REDIRECTS from worker/index.js and rewrites links to retired articles at build time, so queued payloads (next: denied-without-a-hearing, due 12-28) cannot trip it. Build log line: LINK REWRITE. Rollback: revert this commit.
 - BLOG UNINDEXED MAP APPLIED - 2026-12-21, Weekly SEO session (claude.ai/code/session_018dBQER6Dt8LCxokTjxciBq), Chris GO 5 then "make a decision based on best practices". Map: claude/BLOG-UNINDEXED-MAP-2026-12-21.md in the Project. 12 explainers Google would not index are 301s in worker/index.js CONSOLIDATED_REDIRECTS (sources kept in archive/retired-posts-2026-12-21/); every inbound link repointed (self-links unlinked). The six single checklists carry `noindex, follow` (base.njk) and are out of sitemap.xml; they stay live and linked. pleaded-guilty-lawyer-misled-him and husband-lost-his-appeal-is-it-over gain hub links. Sitemap 87 to 69 URLs. Rollback: revert this commit.
 - FREE REVIEW BUTTON FIXED + /start/ PAGE - 2026-12-15, joined Claude session, on Chris's instruction. The phone bar's "Free review" went to /#contact, but the homepage videos load late and pushed the form ~2,300px down, so visitors landed on a video. New /start/ page (call buttons + conversion-block form). Bar now: "Call now 24/7" 786-408-5073 (Rosie) | Client Intake | Free review -> /start/. Every /#contact link (nav, hero, pages, 20 articles, llms.txt) now points to /start/. Homepage re-scrolls to #contact after the videos render, for the in-page "Get a Quote" links.
 - CLIENT INTAKE LINE HOURS - 2026-12-15 18:49 ET, Chris: take out every "4 to 8 PM" and say "available 24 hours a day, 7 days a week". Do not name who answers. No 4 to 8 hours anywhere on either site.
