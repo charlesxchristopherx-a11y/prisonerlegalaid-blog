@@ -97,6 +97,7 @@
      intake_submit  -- intake form submitted
      form_download  -- an official court form PDF downloaded
      checklist_view -- a filing checklist opened
+     case_review_click -- a link to the case review form (cta_place says which one)
 
    hostname is sent on every event because .com and .blog share one GA4
    property and must stay separable in reporting. */
@@ -117,6 +118,13 @@
       send('form_download', {
         file_name: href.split('/').pop().split('?')[0],
         page_path: location.pathname
+      });
+    } else if (href.indexOf('/start/') === 0 || href === '/#contact') {
+      // Case review links (2026-12-27): .com has counted these since 2026-12-21, .blog did not.
+      send('case_review_click', {
+        link_url: href,
+        page_path: location.pathname,
+        cta_place: a.getAttribute('data-cta') || 'inline'
       });
     }
   }, true);
@@ -177,7 +185,7 @@
 <body>
 <div class="topstrip">
   <div class="wrap">
-    <span class="mono">Mon to Fri 9 AM to 6 PM · Sat 10 AM to 2 PM EST</span>
+    <span class="mono">Office hours: Mon to Fri 9 AM to 6 PM · Sat 10 AM to 2 PM EST</span>
     <span>Family Help Line, answered 24/7: <a href="tel:+17864085073">786-408-5073</a>{% if phones.customerServiceLine %} &middot; Client Intake Line: <a href="tel:+16452313957,101">(645) 231-3957 ext. 101</a>{% endif %}</span>
   </div>
 </div>

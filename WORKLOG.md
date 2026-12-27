@@ -8,6 +8,17 @@ both repos and say so in each entry.**
 
 ---
 
+## 2026-12-27 · chat · (this commit) - SEO audit 2026-12-27 fixes
+- Did: case review line above the first H2 of every article, from the template (src/_includes/review-cta.njk), linking to /start/. Opt out with `review_cta: false`; used only on somebody-called-offering-early-release (a scam warning).
+- Did: GA4 `case_review_click` now fires on .blog for /start/ and /#contact links, with cta_place. Before today .blog did not record these at all.
+- Did: /start/ added to the sitemap. The six /checklists/* pages were NOT added: they are noindex on purpose since 2026-12-21. The audit's finding 2 missed that.
+- Did: equitable-tolling article now speaks to the family (title, answer, FAQ, body). Legal content unchanged.
+- Did: main number reads "answered 24/7" everywhere; the 9 to 6 hours are labeled office hours.
+- For the next audit: the case review link is /start/, not /#contact. Do not flag articles for linking to /start/.
+- Verified: build clean, 7 tests pass, link check passes, tracking click-tested locally, separate agent review.
+- HANDOFF updated: no
+- Open for next session: read case_review_click by cta_place around 2027-01-11. authority-audit.js already failed on some articles before this work (missing authorities blocks); not touched.
+
 ## 2026-09-04 · chat · (this commit) — SEO backlog worked to the end of what data supports: P1.16, P1.11, P1.14, and a near-miss on /topics/
 
 **The one-line summary:** picked up `SEO-HANDOFF-2026-09-04.md` and worked the remaining queue in its stated order. Shipped P1.16 (search-intent titles), P1.11 (primary-source citation standard, machine-enforced) and P1.14 (six filing checklists). P0.4, P0.5 and P1.15 remain blocked on the Google service account and were not worked around.

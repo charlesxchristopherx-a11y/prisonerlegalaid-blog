@@ -106,7 +106,12 @@ layout: base.njk
   </div>
   {% endif %}
   {% if not video %}{% include "article-video.njk" %}{% endif %}
+  {% if review_cta !== false %}
+  {% set reviewTop %}{% include "review-cta.njk" %}{% endset %}
+  {{ content | beforeFirstH2(reviewTop) | safe }}
+  {% else %}
   {{ content | safe }}
+  {% endif %}
   {% if faq %}
   <section class="post-faq" style="margin:36px 0 0">
     <h2 style="font-size:22px;margin:0 0 16px">Common questions</h2>
@@ -152,7 +157,7 @@ layout: base.njk
   {% endif %}
   <div class="post-cta">
     <strong>Need a motion prepared?</strong> Talk to our team about your situation.
-    Call <a href="tel:+17864085073">786-408-5073</a> (Mon to Fri 9 to 6, Sat 10 to 2 EST){% if phones.customerServiceLine %}, call our Client Intake Line at <a href="tel:+16452313957,101">(645) 231-3957 ext. 101</a> (available 24 hours a day, 7 days a week){% endif %}, or email
+    Call <a href="tel:+17864085073">786-408-5073</a> (answered 24/7){% if phones.customerServiceLine %}, call our Client Intake Line at <a href="tel:+16452313957,101">(645) 231-3957 ext. 101</a> (available 24 hours a day, 7 days a week){% endif %}, or email
     <a href="mailto:info@prisonerlegalaid.com">info@prisonerlegalaid.com</a>.
   </div>
   {% set ctaHeading = "Need this prepared for your case?" %}

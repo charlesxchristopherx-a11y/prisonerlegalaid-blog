@@ -86,6 +86,17 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("limit", (arr, n) => arr.slice(0, n));
 
+  // Inserts `block` before the first <h2 of the rendered article (2026-12-27, same logic as .com's
+  // packetCtaTop). No H2: after the first paragraph. Neither: first.
+  eleventyConfig.addFilter("beforeFirstH2", (html, block) => {
+    const s = String(html || "");
+    const i = s.search(/<h2[\s>]/i);
+    if (i !== -1) return s.slice(0, i) + block + s.slice(i);
+    const p = s.indexOf("</p>");
+    if (p !== -1) return s.slice(0, p + 4) + block + s.slice(p + 4);
+    return block + s;
+  });
+
   eleventyConfig.addFilter("dateISO", (d) => new Date(d).toISOString().slice(0, 10));
   // RFC-822 dates for /sitemap.rss (Hands Brief 33). Noon UTC so a date-only post never slips a day.
   eleventyConfig.addFilter("rssDate", (d) => { const x = new Date(d); if (!x.getUTCHours() && !x.getUTCMinutes()) x.setUTCHours(12); return x.toUTCString().replace("GMT", "+0000"); });
